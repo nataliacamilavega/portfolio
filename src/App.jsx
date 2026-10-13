@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
 import styled, { createGlobalStyle, useTheme } from "styled-components";
 
 import Theme from "./Components/Theme/Theme";
@@ -13,6 +13,9 @@ import Contact from "./Components/Contacto/Contact";
 import Projects from "./Components/Projects/Projects";
 import Freelance from "./Components/Freelance/Freelance";
 import Analytics from "./Components/Analytics/Analytics";
+import SusurrusIndex from "./Components/Susurrus/SusurrusIndex";
+import SusurrusLayout from "./Components/Susurrus/SusurrusLayout";
+import LegalDoc from "./Components/Susurrus/LegalDoc";
 
 const GlobalStyle = createGlobalStyle`
   html {
@@ -117,6 +120,31 @@ const Main = styled.main`
   box-sizing: border-box;
 `;
 
+/** Portfolio con navbar y footer. Las rutas /susurrus usan otro layout. */
+const PortfolioLayout = ({ openMenu, setStateMenu, showLoader }) => (
+  <Shell $openMenu={openMenu}>
+    <SkipLink />
+    <div
+      className="backdropFilterMenu"
+      onClick={() => setStateMenu(!openMenu)}
+      onKeyDown={(event) => {
+        if (event.key === `Enter` || event.key === ` `) {
+          setStateMenu(!openMenu);
+        }
+      }}
+      role="presentation"
+    />
+    {showLoader && <Loader />}
+    <Header>
+      <NavBar openMenu={openMenu} setterMenu={setStateMenu} />
+    </Header>
+    <Main id="main">
+      <Outlet />
+    </Main>
+    <Footer />
+  </Shell>
+);
+
 const App = () => {
   const [openMenu, setStateMenu] = useState(false);
   const [showLoader, setShowLoader] = useState(true);
@@ -136,37 +164,37 @@ const App = () => {
   return (
     <Theme>
       <GlobalStyle />
-      <Shell $openMenu={openMenu}>
-        <SkipLink />
-        <div
-          className="backdropFilterMenu"
-          onClick={() => setStateMenu(!openMenu)}
-          onKeyDown={(event) => {
-            if (event.key === `Enter` || event.key === ` `) {
-              setStateMenu(!openMenu);
+      <BrowserRouter>
+        <Analytics />
+        <Routes>
+          <Route element={<SusurrusLayout />} path="/susurrus">
+            <Route element={<SusurrusIndex />} index />
+            <Route
+              element={<LegalDoc docId="privacidad" />}
+              path="privacidad"
+            />
+            <Route element={<LegalDoc docId="privacy" />} path="privacy" />
+            <Route element={<LegalDoc docId="terminos" />} path="terminos" />
+            <Route element={<LegalDoc docId="terms" />} path="terms" />
+          </Route>
+          <Route
+            element={
+              <PortfolioLayout
+                openMenu={openMenu}
+                setStateMenu={setStateMenu}
+                showLoader={showLoader}
+              />
             }
-          }}
-          role="presentation"
-        />
-        {showLoader && <Loader />}
-        <BrowserRouter>
-          <Analytics />
-          <Header>
-            <NavBar openMenu={openMenu} setterMenu={setStateMenu} />
-          </Header>
-          <Main id="main">
-            <Routes>
-              <Route element={<AboutMe />} path="/" />
-              <Route element={<Studys />} path="/studys" />
-              <Route element={<Habilities />} path="/habilities" />
-              <Route element={<Projects />} path="/projects" />
-              <Route element={<Freelance />} path="/freelance" />
-              <Route element={<Contact />} path="/contact" />
-            </Routes>
-          </Main>
-          <Footer />
-        </BrowserRouter>
-      </Shell>
+          >
+            <Route element={<AboutMe />} path="/" />
+            <Route element={<Studys />} path="/studys" />
+            <Route element={<Habilities />} path="/habilities" />
+            <Route element={<Projects />} path="/projects" />
+            <Route element={<Freelance />} path="/freelance" />
+            <Route element={<Contact />} path="/contact" />
+          </Route>
+        </Routes>
+      </BrowserRouter>
     </Theme>
   );
 };
