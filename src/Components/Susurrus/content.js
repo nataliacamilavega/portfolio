@@ -6,7 +6,7 @@ export const CONTACT_EMAIL = `contacto@nataliavega.com.ar`;
 export const legalDocs = {
   privacidad: {
     title: `Política de privacidad de Susurrus`,
-    updated: `Última actualización: 13 de octubre de 2026.`,
+    updated: `Última actualización: 15 de octubre de 2026.`,
     altLangPath: `/susurrus/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/susurrus/terminos`,
@@ -63,7 +63,7 @@ export const legalDocs = {
           ],
           [
             `Compras`,
-            `**Todavía no están disponibles.** Cuando lo estén, Google Play o el App Store se encargan del cobro y tratan los datos de tu cuenta según sus propias políticas. Susurrus nunca ve tu tarjeta. Para poder restaurar las compras, un servicio de gestión de compras (está previsto RevenueCat) sabrá qué compraste, asociado a un identificador anónimo.`,
+            `Google Play (y, cuando esté disponible, el App Store) se encarga del cobro y trata los datos de tu cuenta según sus propias políticas. Susurrus nunca ve tu tarjeta, tu nombre ni tu email. Para saber qué compraste, mandarte esas colecciones y poder restaurarlas, la app usa **RevenueCat**, un servicio de gestión de compras con servidores en Estados Unidos. RevenueCat recibe un identificador anónimo de esta instalación, lo que compraste, el país de la tienda, datos técnicos del teléfono y la dirección IP, y los trata según su propia política de privacidad.`,
           ],
         ],
       },
@@ -84,7 +84,7 @@ export const legalDocs = {
       { type: `h2`, text: `Tus derechos` },
       {
         type: `p`,
-        text: `Puedes dejar de usar la app y borrarla: eso elimina todos los datos guardados en el teléfono. Como Susurrus no guarda datos tuyos en ningún servidor, no hay otros datos que pedir, corregir ni borrar. Para los registros técnicos del servicio de contenido, puedes escribirnos y te ayudamos a hacer el pedido.`,
+        text: `Puedes dejar de usar la app y borrarla: eso elimina todos los datos guardados en el teléfono. Susurrus no guarda datos tuyos en servidores propios. Tus compras quedan registradas en Google Play y en RevenueCat, asociadas al identificador anónimo, para que puedas restaurarlas. Si quieres que se borre el registro de RevenueCat, o tienes una consulta sobre los registros técnicos del servicio de contenido, escríbenos y te ayudamos a hacer el pedido. Lo que registra Google Play lo gestionas desde tu cuenta de Google.`,
       },
       {
         type: `p`,
@@ -93,14 +93,14 @@ export const legalDocs = {
       { type: `h2`, text: `Cambios en esta política` },
       {
         type: `p`,
-        text: `Si más adelante se agregan medición de uso, compras, un filtro de frases según el país de la tienda o una copia del progreso, esta política se actualiza **antes** de activarlos.`,
+        text: `Si más adelante se agregan medición de uso, otros tipos de compra, un filtro de frases según el país de la tienda o una copia del progreso, esta política se actualiza **antes** de activarlos.`,
       },
     ],
   },
 
   privacy: {
     title: `Susurrus Privacy Policy`,
-    updated: `Last updated: October 13, 2026.`,
+    updated: `Last updated: October 15, 2026.`,
     altLangPath: `/susurrus/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/susurrus/terms`,
@@ -157,7 +157,7 @@ export const legalDocs = {
           ],
           [
             `Purchases`,
-            `**Not available yet.** When they are, Google Play or the App Store handle payment and treat your store account data under their own policies. Susurrus never sees your card. To let you restore purchases, a purchase-management service (RevenueCat is planned) will know what you bought, linked to an anonymous identifier.`,
+            `Google Play (and, once available, the App Store) handles payment and treats your store account data under its own policies. Susurrus never sees your card, your name, or your email. To know what you bought, send you those collections, and let you restore them, the app uses **RevenueCat**, a purchase-management service with servers in the United States. RevenueCat receives an anonymous identifier for this installation, what you bought, the store country, technical data about your phone, and your IP address, and handles them under its own privacy policy.`,
           ],
         ],
       },
@@ -178,7 +178,7 @@ export const legalDocs = {
       { type: `h2`, text: `Your rights` },
       {
         type: `p`,
-        text: `You can stop using the app and delete it: that removes everything stored on your phone. Since Susurrus keeps no data about you on any server, there is nothing else to request, correct, or delete. For the content service’s technical logs, you can write to us and we’ll help you make the request.`,
+        text: `You can stop using the app and delete it: that removes everything stored on your phone. Susurrus keeps no data about you on servers of its own. Your purchases are recorded by Google Play and RevenueCat, linked to the anonymous identifier, so you can restore them. If you want the RevenueCat record deleted, or have a question about the content service’s technical logs, write to us and we’ll help you make the request. What Google Play records is managed from your Google account.`,
       },
       {
         type: `p`,
@@ -187,14 +187,14 @@ export const legalDocs = {
       { type: `h2`, text: `Changes to this policy` },
       {
         type: `p`,
-        text: `If usage measurement, purchases, filtering quotes by store country, or a backup of your progress are added later, this policy will be updated **before** they’re turned on.`,
+        text: `If usage measurement, other kinds of purchases, filtering quotes by store country, or a backup of your progress are added later, this policy will be updated **before** they’re turned on.`,
       },
     ],
   },
 
   terminos: {
     title: `Términos de uso de Susurrus`,
-    updated: `Última actualización: 13 de octubre de 2026.`,
+    updated: `Última actualización: 15 de octubre de 2026.`,
     altLangPath: `/susurrus/terms`,
     altLangLabel: `English`,
     otherDocPath: `/susurrus/privacidad`,
@@ -232,7 +232,7 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `**Las compras todavía no están disponibles.** Cuando lo estén, se harán a través de Google Play o del App Store, con estos planes:`,
+        text: `Las compras se hacen a través de Google Play (y, cuando esté disponible, del App Store), con estos planes:`,
       },
       {
         type: `table`,
@@ -247,6 +247,10 @@ export const legalDocs = {
             `Un solo pago por todas las colecciones de la app, las de hoy y las que se publiquen después, y por las funciones extra, mientras la app siga publicada y se pueda descargar y usar con normalidad.`,
           ],
         ],
+      },
+      {
+        type: `p`,
+        text: `Si ya compraste colecciones, el acceso completo puede ofrecerse con un precio de mejora, que tiene en cuenta lo que ya pagaste. La tienda muestra los precios en tu moneda antes de comprar.`,
       },
       {
         type: `p`,
@@ -284,12 +288,16 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `Natalia puede discontinuar la app, una colección o una función, con el aviso que exijan la ley y la tienda. Una compra es una licencia personal para usar el contenido **mientras la app esté publicada y tu teléfono pueda ejecutarla**. No es un archivo permanente en un servidor.`,
+        text: `Natalia puede discontinuar la app, una colección o una función, con el aviso que exijan la ley y la tienda. Una compra es una licencia personal para usar el contenido dentro de la app **mientras la app esté publicada y mientras funcione en tu teléfono**. No es un archivo permanente en un servidor.`,
+      },
+      {
+        type: `p`,
+        text: `Si la app deja de publicarse o el servicio de contenido se da de baja, puedes seguir usando lo que ya está en tu teléfono mientras la app funcione en él. Pero puede que ya no sea posible descargar contenido, recibir correcciones, restaurar compras ni volver a instalar la app si la borras o cambias de teléfono. Esto no limita los derechos que te den la ley o las reglas de la tienda.`,
       },
       { type: `h2`, text: `6. Avisos y disponibilidad` },
       {
         type: `p`,
-        text: `Los avisos se programan en tu teléfono, a la hora que elijas (por defecto, a las 10:00). Dependen del sistema, del permiso que des y del teléfono. Puedes rechazarlos o pausarlos, y la app sigue funcionando.`,
+        text: `Los avisos se programan en tu teléfono, por defecto a las 10:00; elegir otra hora es parte del acceso completo. Dependen del sistema, del permiso que des y del teléfono. Puedes rechazarlos o pausarlos, y la app sigue funcionando.`,
       },
       {
         type: `p`,
@@ -312,7 +320,7 @@ export const legalDocs = {
       { type: `h2`, text: `9. Cambios en estos términos` },
       {
         type: `p`,
-        text: `Estos términos pueden actualizarse. Si un cambio es importante (por ejemplo, la activación de las compras o datos que salgan del teléfono), el texto nuevo se publica en la app o en esta página **antes** de que el cambio entre en vigor. Donde la ley exija un aviso más claro, se da ese aviso.`,
+        text: `Estos términos pueden actualizarse. Si un cambio es importante (por ejemplo, nuevos tipos de compra o datos que salgan del teléfono), el texto nuevo se publica en la app o en esta página **antes** de que el cambio entre en vigor. Donde la ley exija un aviso más claro, se da ese aviso.`,
       },
       { type: `h2`, text: `10. Ley aplicable y contacto` },
       {
@@ -328,7 +336,7 @@ export const legalDocs = {
 
   terms: {
     title: `Susurrus Terms of Use`,
-    updated: `Last updated: October 13, 2026.`,
+    updated: `Last updated: October 15, 2026.`,
     altLangPath: `/susurrus/terminos`,
     altLangLabel: `Español`,
     otherDocPath: `/susurrus/privacy`,
@@ -366,7 +374,7 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `**Purchases aren’t available yet.** When they are, they’ll go through Google Play or the App Store, with these plans:`,
+        text: `Purchases go through Google Play (and, once available, the App Store), with these plans:`,
       },
       {
         type: `table`,
@@ -381,6 +389,10 @@ export const legalDocs = {
             `One payment for every collection in the app, those available today and those published later, plus the extra features, for as long as the app remains published and can be downloaded and used normally.`,
           ],
         ],
+      },
+      {
+        type: `p`,
+        text: `If you already bought collections, full access may be offered at an upgrade price that takes into account what you already paid. The store shows prices in your currency before you buy.`,
       },
       {
         type: `p`,
@@ -415,12 +427,16 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `Natalia may discontinue the app, a collection, or a feature, with whatever notice the law and the store require. A purchase is a personal license to use the content **while the app is published and your phone can run it**. It is not a permanent archive on a server.`,
+        text: `Natalia may discontinue the app, a collection, or a feature, with whatever notice the law and the store require. A purchase is a personal license to use the content in the app **while the app is published and while it works on your phone**. It is not a permanent archive on a server.`,
+      },
+      {
+        type: `p`,
+        text: `If the app stops being published or the content service is shut down, you can keep using what’s already on your phone for as long as the app works on it. But it may no longer be possible to download content, receive corrections, restore purchases, or reinstall the app if you delete it or change phones. This doesn’t limit the rights the law or the store’s rules give you.`,
       },
       { type: `h2`, text: `6. Notifications and availability` },
       {
         type: `p`,
-        text: `Notifications are scheduled on your phone, at the time you choose (10:00 by default). They depend on the system, the permission you give, and your phone. You can decline or pause them, and the app keeps working.`,
+        text: `Notifications are scheduled on your phone, at 10:00 by default; choosing another time is part of full access. They depend on the system, the permission you give, and your phone. You can decline or pause them, and the app keeps working.`,
       },
       {
         type: `p`,
@@ -443,7 +459,7 @@ export const legalDocs = {
       { type: `h2`, text: `9. Changes to these terms` },
       {
         type: `p`,
-        text: `These terms may be updated. If a change is significant (for example, purchases going live, or data leaving the phone), the new text is published in the app or on this page **before** the change takes effect. Where the law requires clearer notice, that notice is given.`,
+        text: `These terms may be updated. If a change is significant (for example, new kinds of purchases, or data leaving the phone), the new text is published in the app or on this page **before** the change takes effect. Where the law requires clearer notice, that notice is given.`,
       },
       { type: `h2`, text: `10. Governing law and contact` },
       {
