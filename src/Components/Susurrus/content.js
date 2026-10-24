@@ -6,7 +6,7 @@ export const CONTACT_EMAIL = `contacto@nataliavega.com.ar`;
 export const legalDocs = {
   privacidad: {
     title: `Política de privacidad de Susurrus`,
-    updated: `Última actualización: 15 de octubre de 2026.`,
+    updated: `Última actualización: 24 de octubre de 2026.`,
     altLangPath: `/susurrus/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/susurrus/terminos`,
@@ -36,7 +36,8 @@ export const legalDocs = {
           `El idioma y la apariencia que elegiste.`,
           `Tu orden personal de fichas, las fichas que recibiste y sus fechas, y cuántas usaste del cupo gratis.`,
           `La hora de los avisos, si están en pausa y si ya se pidió el permiso de notificaciones.`,
-          `Las colecciones que tienes activas.`,
+          `Las colecciones que tienes activas o en pausa, y tu plan semanal.`,
+          `Si la app ya te pidió que la califiques, el día y la versión en que lo hizo, para no volver a pedirlo antes de tiempo.`,
           `Una copia del contenido descargado, para poder leerlo sin conexión.`,
         ],
       },
@@ -55,11 +56,15 @@ export const legalDocs = {
         rows: [
           [
             `Al descargar el contenido`,
-            `La app pide las fichas a un servicio de base de datos externo, Supabase, que procesa la información en servidores de Estados Unidos. El pedido incluye qué colección y qué versión del contenido necesita la app. Como en cualquier conexión a internet, el servicio recibe la dirección IP del teléfono y puede guardarla en sus registros técnicos durante un tiempo limitado, según su propia política de privacidad. No se envía ningún dato de tu progreso.`,
+            `La app pide las fichas a un servicio de base de datos externo, Supabase, que procesa la información en servidores de Estados Unidos. El pedido incluye qué colección y qué versión del contenido necesita la app, y el país de tu cuenta de la tienda, que decide qué frases se pueden mostrar según los derechos de autor de ese país. Si compraste algo, incluye también el identificador anónimo de compras, para que el servicio le pregunte a RevenueCat qué compraste. Como en cualquier conexión a internet, el servicio recibe la dirección IP del teléfono y puede guardarla en sus registros técnicos durante un tiempo limitado, según su propia política de privacidad. No se envía ningún dato de tu progreso.`,
           ],
           [
             `Avisos`,
             `Se programan en el teléfono. No se usa ni se envía un identificador de notificaciones push.`,
+          ],
+          [
+            `Uso de la app`,
+            `Para saber qué funciona y qué mejorar, la app usa **Google Analytics para Firebase**, un servicio de Google. Le cuenta qué pantallas se abren y algunas acciones: abrir una ficha, compartirla, tocar un aviso, terminar la presentación, abrir la tienda, cómo termina una compra, cuándo se te pide calificar la app y los cambios en «Contenido diario». También si compraste algo, si tienes los avisos activados y el idioma de la app. Google recibe eso junto con un identificador de esta instalación que crea Firebase, el modelo y el sistema del teléfono, la versión de la app y el país o la región, que deduce de la dirección IP. **No se envía el identificador de publicidad**, ni tu nombre, ni tu email, ni lo que escribes. Los datos se usan solo para mejorar la app, nunca para publicidad, se guardan 14 meses y Google los trata según su propia política de privacidad.`,
           ],
           [
             `Compras`,
@@ -69,7 +74,7 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `No vendemos datos. No hay seguimiento entre apps ni analítica de uso. Si algún día se agrega medición de uso, esta política se actualiza **antes** de activarla.`,
+        text: `No vendemos datos y no hay publicidad. No hay seguimiento entre apps: el identificador de Google Analytics es solo de Susurrus.`,
       },
       { type: `h2`, text: `Lo que no pedimos` },
       {
@@ -79,12 +84,12 @@ export const legalDocs = {
       { type: `h2`, text: `Menores` },
       {
         type: `p`,
-        text: `La app no está dirigida a niños, no muestra publicidad y no recoge datos personales.`,
+        text: `La app no está dirigida a niños, no muestra publicidad y no pide datos personales.`,
       },
       { type: `h2`, text: `Tus derechos` },
       {
         type: `p`,
-        text: `Puedes dejar de usar la app y borrarla: eso elimina todos los datos guardados en el teléfono. Susurrus no guarda datos tuyos en servidores propios. Tus compras quedan registradas en Google Play y en RevenueCat, asociadas al identificador anónimo, para que puedas restaurarlas. Si quieres que se borre el registro de RevenueCat, o tienes una consulta sobre los registros técnicos del servicio de contenido, escríbenos y te ayudamos a hacer el pedido. Lo que registra Google Play lo gestionas desde tu cuenta de Google.`,
+        text: `Puedes dejar de usar la app y borrarla: eso elimina todos los datos guardados en el teléfono. Susurrus no guarda datos tuyos en servidores propios. Tus compras quedan registradas en Google Play y en RevenueCat, asociadas al identificador anónimo, para que puedas restaurarlas. Si quieres que se borre el registro de RevenueCat o lo que mide Google Analytics de esta instalación, o tienes una consulta sobre los registros técnicos del servicio de contenido, escríbenos y te ayudamos a hacer el pedido. Lo que registra Google Play lo gestionas desde tu cuenta de Google.`,
       },
       {
         type: `p`,
@@ -93,14 +98,14 @@ export const legalDocs = {
       { type: `h2`, text: `Cambios en esta política` },
       {
         type: `p`,
-        text: `Si más adelante se agregan medición de uso, otros tipos de compra, un filtro de frases según el país de la tienda o una copia del progreso, esta política se actualiza **antes** de activarlos.`,
+        text: `Si más adelante se mide algo más que lo de arriba, o se agregan otros tipos de compra o una copia del progreso, esta política se actualiza **antes** de activarlos.`,
       },
     ],
   },
 
   privacy: {
     title: `Susurrus Privacy Policy`,
-    updated: `Last updated: October 15, 2026.`,
+    updated: `Last updated: October 24, 2026.`,
     altLangPath: `/susurrus/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/susurrus/terms`,
@@ -130,7 +135,8 @@ export const legalDocs = {
           `The language and appearance you chose.`,
           `Your personal order of cards, the cards you’ve received and their dates, and how much of the free quota you’ve used.`,
           `Your notification time, whether notifications are paused, and whether permission was already requested.`,
-          `Which collections you have active.`,
+          `Which collections you have active or paused, and your weekly plan.`,
+          `If the app has already asked you to rate it, the day and the version when it did, so it doesn’t ask again too soon.`,
           `A copy of the downloaded content, so you can read it offline.`,
         ],
       },
@@ -149,11 +155,15 @@ export const legalDocs = {
         rows: [
           [
             `Downloading content`,
-            `The app requests its cards from an external database service, Supabase, which processes data on servers in the United States. The request says which collection and which content version the app needs. As with any internet connection, the service receives your phone’s IP address and may keep it in its technical logs for a limited time, under its own privacy policy. No data about your progress is sent.`,
+            `The app requests its cards from an external database service, Supabase, which processes data on servers in the United States. The request says which collection and which content version the app needs, and the country of your store account, which decides which quotes can be shown under that country’s copyright rules. If you bought something, it also includes the anonymous purchase identifier, so the service can ask RevenueCat what you bought. As with any internet connection, the service receives your phone’s IP address and may keep it in its technical logs for a limited time, under its own privacy policy. No data about your progress is sent.`,
           ],
           [
             `Notifications`,
             `Scheduled on your phone. No push-notification identifier is used or sent.`,
+          ],
+          [
+            `App usage`,
+            `To learn what works and what to improve, the app uses **Google Analytics for Firebase**, a Google service. It reports which screens are opened and a few actions: opening a card, sharing it, tapping a notification, finishing the introduction, opening the shop, how a purchase ends, when you’re asked to rate the app, and changes to “Daily content”. Also whether you bought something, whether notifications are on, and the app’s language. Google receives this along with an identifier for this installation created by Firebase, your phone’s model and system, the app version, and the country or region, which it infers from your IP address. **The advertising identifier is not sent**, nor your name, your email, or anything you write. The data is used only to improve the app, never for advertising, is kept for 14 months, and Google handles it under its own privacy policy.`,
           ],
           [
             `Purchases`,
@@ -163,7 +173,7 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `We don’t sell data. There is no cross-app tracking and no usage analytics. If usage measurement is ever added, this policy will be updated **before** it’s turned on.`,
+        text: `We don’t sell data and there are no ads. There is no cross-app tracking: the Google Analytics identifier belongs to Susurrus only.`,
       },
       { type: `h2`, text: `What we don’t ask for` },
       {
@@ -173,12 +183,12 @@ export const legalDocs = {
       { type: `h2`, text: `Children` },
       {
         type: `p`,
-        text: `The app is not directed at children, shows no ads, and doesn’t collect personal data.`,
+        text: `The app is not directed at children, shows no ads, and doesn’t ask for personal data.`,
       },
       { type: `h2`, text: `Your rights` },
       {
         type: `p`,
-        text: `You can stop using the app and delete it: that removes everything stored on your phone. Susurrus keeps no data about you on servers of its own. Your purchases are recorded by Google Play and RevenueCat, linked to the anonymous identifier, so you can restore them. If you want the RevenueCat record deleted, or have a question about the content service’s technical logs, write to us and we’ll help you make the request. What Google Play records is managed from your Google account.`,
+        text: `You can stop using the app and delete it: that removes everything stored on your phone. Susurrus keeps no data about you on servers of its own. Your purchases are recorded by Google Play and RevenueCat, linked to the anonymous identifier, so you can restore them. If you want the RevenueCat record or what Google Analytics measured for this installation deleted, or have a question about the content service’s technical logs, write to us and we’ll help you make the request. What Google Play records is managed from your Google account.`,
       },
       {
         type: `p`,
@@ -187,14 +197,14 @@ export const legalDocs = {
       { type: `h2`, text: `Changes to this policy` },
       {
         type: `p`,
-        text: `If usage measurement, other kinds of purchases, filtering quotes by store country, or a backup of your progress are added later, this policy will be updated **before** they’re turned on.`,
+        text: `If anything beyond the above is measured later, or other kinds of purchases or a backup of your progress are added, this policy will be updated **before** they’re turned on.`,
       },
     ],
   },
 
   terminos: {
     title: `Términos de uso de Susurrus`,
-    updated: `Última actualización: 15 de octubre de 2026.`,
+    updated: `Última actualización: 24 de octubre de 2026.`,
     altLangPath: `/susurrus/terms`,
     altLangLabel: `English`,
     otherDocPath: `/susurrus/privacidad`,
@@ -262,7 +272,7 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `Los reembolsos los deciden **Google Play** o el **App Store**, según sus reglas y la ley que corresponda. Susurrus no gestiona reembolsos propios. «Restaurar compras», con la misma cuenta de la tienda, te devuelve lo que compraste. No te devuelve el progreso del teléfono.`,
+        text: `Los reembolsos los deciden **Google Play** o el **App Store**, según sus reglas y la ley que corresponda. Susurrus no gestiona reembolsos propios. Si una compra se reembolsa, la app deja de ofrecer lo que incluía, y lo que habías personalizado con ella (la hora de los avisos, el plan semanal o las colecciones en pausa) vuelve a como viene de fábrica. «Restaurar compras», con la misma cuenta de la tienda, te devuelve lo que compraste. No te devuelve el progreso del teléfono.`,
       },
       { type: `h2`, text: `3. Tu progreso queda en el teléfono` },
       {
@@ -297,7 +307,7 @@ export const legalDocs = {
       { type: `h2`, text: `6. Avisos y disponibilidad` },
       {
         type: `p`,
-        text: `Los avisos se programan en tu teléfono, por defecto a las 10:00; elegir otra hora es parte del acceso completo. Dependen del sistema, del permiso que des y del teléfono. Puedes rechazarlos o pausarlos, y la app sigue funcionando.`,
+        text: `Los avisos se programan en tu teléfono, por defecto a las 10:00. Elegir otra hora y armar un plan semanal (qué colección llega cada día, o que un día no llegue nada) son parte del acceso completo. Quien compró al menos una colección puede poner en pausa las colecciones que no quiere recibir por un tiempo. Dependen del sistema, del permiso que des y del teléfono. Puedes rechazarlos o pausarlos, y la app sigue funcionando.`,
       },
       {
         type: `p`,
@@ -336,7 +346,7 @@ export const legalDocs = {
 
   terms: {
     title: `Susurrus Terms of Use`,
-    updated: `Last updated: October 15, 2026.`,
+    updated: `Last updated: October 24, 2026.`,
     altLangPath: `/susurrus/terminos`,
     altLangLabel: `Español`,
     otherDocPath: `/susurrus/privacy`,
@@ -404,7 +414,7 @@ export const legalDocs = {
       },
       {
         type: `p`,
-        text: `Refunds are decided by **Google Play** or the **App Store**, under their rules and the applicable law. Susurrus does not handle refunds itself. “Restore purchases”, with the same store account, gives you back what you bought. It does not bring back the progress stored on your phone.`,
+        text: `Refunds are decided by **Google Play** or the **App Store**, under their rules and the applicable law. Susurrus does not handle refunds itself. If a purchase is refunded, the app stops offering what it included, and whatever you had personalized with it (the notification time, the weekly plan or paused collections) goes back to the default settings. “Restore purchases”, with the same store account, gives you back what you bought. It does not bring back the progress stored on your phone.`,
       },
       { type: `h2`, text: `3. Your progress stays on your phone` },
       {
@@ -436,7 +446,7 @@ export const legalDocs = {
       { type: `h2`, text: `6. Notifications and availability` },
       {
         type: `p`,
-        text: `Notifications are scheduled on your phone, at 10:00 by default; choosing another time is part of full access. They depend on the system, the permission you give, and your phone. You can decline or pause them, and the app keeps working.`,
+        text: `Notifications are scheduled on your phone, at 10:00 by default. Choosing another time and setting up a weekly plan (which collection arrives each day, or nothing on a given day) are part of full access. If you bought at least one collection, you can pause the collections you don’t want to receive for a while. They depend on the system, the permission you give, and your phone. You can decline or pause them, and the app keeps working.`,
       },
       {
         type: `p`,
