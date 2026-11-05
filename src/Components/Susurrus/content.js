@@ -6,7 +6,7 @@ export const CONTACT_EMAIL = `contacto@nataliavega.com.ar`;
 export const legalDocs = {
   privacidad: {
     title: `Política de privacidad de Susurrus`,
-    updated: `Última actualización: 24 de octubre de 2026.`,
+    updated: `Última actualización: 4 de noviembre de 2026.`,
     altLangPath: `/susurrus/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/susurrus/terminos`,
@@ -64,7 +64,7 @@ export const legalDocs = {
           ],
           [
             `Uso de la app`,
-            `Para saber qué funciona y qué mejorar, la app usa **Google Analytics para Firebase**, un servicio de Google. Le cuenta qué pantallas se abren y algunas acciones: abrir una ficha, compartirla, tocar un aviso, terminar la presentación, abrir la tienda, cómo termina una compra, cuándo se te pide calificar la app y los cambios en «Contenido diario». También si compraste algo, si tienes los avisos activados y el idioma de la app. Google recibe eso junto con un identificador de esta instalación que crea Firebase, el modelo y el sistema del teléfono, la versión de la app y el país o la región, que deduce de la dirección IP. **No se envía el identificador de publicidad**, ni tu nombre, ni tu email, ni lo que escribes. Los datos se usan solo para mejorar la app, nunca para publicidad, se guardan 14 meses y Google los trata según su propia política de privacidad.`,
+            `Para saber qué funciona y qué mejorar, la app usa **Google Analytics para Firebase**, un servicio de Google. Le cuenta qué pantallas se abren y algunas acciones: abrir una ficha, compartirla, abrir el correo para reportar un problema, tocar un aviso, terminar la presentación, abrir la tienda, cómo termina una compra, cuándo se te pide calificar la app y los cambios en «Contenido diario». También si compraste algo, si tienes los avisos activados y el idioma de la app. Google recibe eso junto con un identificador de esta instalación que crea Firebase, el modelo y el sistema del teléfono, la versión de la app y el país o la región, que deduce de la dirección IP. **No se envía el identificador de publicidad**, ni tu nombre, ni tu email, ni lo que escribes. Los datos se usan solo para mejorar la app, nunca para publicidad, se guardan 14 meses y Google los trata según su propia política de privacidad.`,
           ],
           [
             `Compras`,
@@ -105,7 +105,7 @@ export const legalDocs = {
 
   privacy: {
     title: `Susurrus Privacy Policy`,
-    updated: `Last updated: October 24, 2026.`,
+    updated: `Last updated: November 4, 2026.`,
     altLangPath: `/susurrus/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/susurrus/terms`,
@@ -163,7 +163,7 @@ export const legalDocs = {
           ],
           [
             `App usage`,
-            `To learn what works and what to improve, the app uses **Google Analytics for Firebase**, a Google service. It reports which screens are opened and a few actions: opening a card, sharing it, tapping a notification, finishing the introduction, opening the shop, how a purchase ends, when you’re asked to rate the app, and changes to “Daily content”. Also whether you bought something, whether notifications are on, and the app’s language. Google receives this along with an identifier for this installation created by Firebase, your phone’s model and system, the app version, and the country or region, which it infers from your IP address. **The advertising identifier is not sent**, nor your name, your email, or anything you write. The data is used only to improve the app, never for advertising, is kept for 14 months, and Google handles it under its own privacy policy.`,
+            `To learn what works and what to improve, the app uses **Google Analytics for Firebase**, a Google service. It reports which screens are opened and a few actions: opening a card, sharing it, opening the email to report a problem, tapping a notification, finishing the introduction, opening the shop, how a purchase ends, when you’re asked to rate the app, and changes to “Daily content”. Also whether you bought something, whether notifications are on, and the app’s language. Google receives this along with an identifier for this installation created by Firebase, your phone’s model and system, the app version, and the country or region, which it infers from your IP address. **The advertising identifier is not sent**, nor your name, your email, or anything you write. The data is used only to improve the app, never for advertising, is kept for 14 months, and Google handles it under its own privacy policy.`,
           ],
           [
             `Purchases`,
