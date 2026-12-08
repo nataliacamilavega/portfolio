@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
-import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Outlet,
+  Navigate,
+} from "react-router-dom";
 import styled, { createGlobalStyle, useTheme } from "styled-components";
 
 import Theme from "./Components/Theme/Theme";
@@ -16,6 +22,7 @@ import Analytics from "./Components/Analytics/Analytics";
 import SusurrusIndex from "./Components/Susurrus/SusurrusIndex";
 import SusurrusLayout from "./Components/Susurrus/SusurrusLayout";
 import LegalDoc from "./Components/Susurrus/LegalDoc";
+import { storlitDocs } from "./Components/Storlit/content";
 
 const GlobalStyle = createGlobalStyle`
   html {
@@ -176,6 +183,35 @@ const App = () => {
             <Route element={<LegalDoc docId="privacy" />} path="privacy" />
             <Route element={<LegalDoc docId="terminos" />} path="terminos" />
             <Route element={<LegalDoc docId="terms" />} path="terms" />
+          </Route>
+          {/* Storlit solo tiene política de privacidad: /storlit lleva directo a ella. */}
+          <Route
+            element={<SusurrusLayout title={`Storlit — Privacidad`} />}
+            path="/storlit"
+          >
+            <Route element={<Navigate replace to="privacidad" />} index />
+            <Route
+              element={
+                <LegalDoc
+                  brand="Storlit"
+                  docId="privacidad"
+                  docs={storlitDocs}
+                  homePath={null}
+                />
+              }
+              path="privacidad"
+            />
+            <Route
+              element={
+                <LegalDoc
+                  brand="Storlit"
+                  docId="privacy"
+                  docs={storlitDocs}
+                  homePath={null}
+                />
+              }
+              path="privacy"
+            />
           </Route>
           <Route
             element={

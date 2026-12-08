@@ -219,21 +219,33 @@ function Block({ block }) {
 }
 
 /**
- * Página legal de Susurrus (privacidad o términos) para Play Store y lectura pública.
- * @param {{ docId: keyof typeof legalDocs }} props
+ * Página legal de una app (privacidad o términos) para Play Store y lectura pública. Sin más props
+ * que `docId`, es la de Susurrus.
+ *
+ * @example
+ * <LegalDoc brand="Storlit" docId="privacy" docs={storlitDocs} homePath={null} />
+ *
+ * @param {{ docId: string, docs?: typeof legalDocs, brand?: string, homePath?: string | null }} props
  */
-const LegalDoc = ({ docId }) => {
-  const doc = legalDocs[docId];
+const LegalDoc = ({
+  brand = `Susurrus`,
+  docId,
+  docs = legalDocs,
+  homePath = `/susurrus`,
+}) => {
+  const doc = docs[docId];
   if (!doc) return null;
 
   return (
     <>
       <DocNav aria-label="Document navigation">
-        <Link to="/susurrus">Susurrus</Link>
+        {homePath && <Link to={homePath}>{brand}</Link>}
         <Link to={doc.altLangPath}>{doc.altLangLabel}</Link>
-        <Link to={doc.otherDocPath}>{doc.otherDocLabel}</Link>
+        {doc.otherDocPath && (
+          <Link to={doc.otherDocPath}>{doc.otherDocLabel}</Link>
+        )}
       </DocNav>
-      <Brand>Susurrus</Brand>
+      <Brand>{brand}</Brand>
       <Title>{doc.title}</Title>
       <Updated>{doc.updated}</Updated>
       {doc.blocks.map((block, index) => (

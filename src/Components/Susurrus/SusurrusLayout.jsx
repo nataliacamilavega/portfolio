@@ -60,16 +60,22 @@ const Paper = styled.main`
 export { colors };
 
 /**
- * Layout solo para documentos legales de Susurrus: sin navbar ni footer del portfolio.
+ * Layout solo para documentos legales de las apps (Susurrus, Storlit): sin navbar ni footer del
+ * portfolio.
+ *
+ * @example
+ * <SusurrusLayout title="Storlit — Privacidad" />
+ *
+ * @param {{ title?: string }} props
  */
-const SusurrusLayout = () => {
+const SusurrusLayout = ({ title = `Susurrus — Documentos` }) => {
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = `Susurrus — Documentos`;
+    document.title = title;
     return () => {
       document.title = previousTitle;
     };
-  }, []);
+  }, [title]);
 
   return (
     <Shell>
