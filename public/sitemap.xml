@@ -68,13 +68,25 @@
   </url>
   <url>
     <loc>https://nataliavega.com.ar/storlit/privacidad</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://nataliavega.com.ar/storlit/privacy</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://nataliavega.com.ar/storlit/terms</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://nataliavega.com.ar/storlit/terminos</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

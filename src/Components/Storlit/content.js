@@ -1,18 +1,20 @@
 import { CONTACT_EMAIL } from "../Susurrus/content";
 
-/** Política de privacidad de Storlit, en español y en inglés. Se renderiza con el LegalDoc de Susurrus. */
+/** Política de privacidad y términos de uso de Storlit, en español y en inglés. Se renderizan con el LegalDoc de Susurrus. */
 
-/** @type {Record<string, { title: string, updated: string, altLangPath: string, altLangLabel: string, blocks: import("../Susurrus/content").Block[] }>} */
+/** @type {Record<string, { title: string, updated: string, altLangPath: string, altLangLabel: string, otherDocPath?: string, otherDocLabel?: string, blocks: import("../Susurrus/content").Block[] }>} */
 export const storlitDocs = {
   privacidad: {
     title: `Política de privacidad de Storlit`,
-    updated: `Última actualización: 8 de diciembre de 2026.`,
+    updated: `Última actualización: 9 de diciembre de 2026.`,
     altLangPath: `/storlit/privacy`,
     altLangLabel: `English`,
+    otherDocPath: `/storlit/terminos`,
+    otherDocLabel: `Términos de uso`,
     blocks: [
       {
         type: `p`,
-        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas, no muestra publicidad, no mide cómo usas la app y no se conecta a ningún servidor de Storlit. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
+        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas, no muestra publicidad y no mide cómo usas la app. Solo se conecta a internet para las compras de Storlit Plus. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
       },
       {
         type: `p`,
@@ -42,6 +44,7 @@ export const storlitDocs = {
           `Tu biblioteca: el título, el autor, la tapa y los capítulos que la app lee de cada archivo, y dónde está cada archivo en el teléfono.`,
           `Por dónde vas en cada libro, qué capítulos terminaste, la velocidad de cada libro y tus marcadores.`,
           `Tus preferencias: idioma, apariencia, orden de la biblioteca, cuánto saltan los botones para adelantar y retroceder, la velocidad por defecto, los minutos del temporizador y si ya viste la guía de inicio.`,
+          `Si compraste Storlit Plus, una copia de esa compra, para no tener que preguntarle a la tienda cada vez que abres la app.`,
         ],
       },
       {
@@ -59,12 +62,16 @@ export const storlitDocs = {
       { type: `h2`, text: `Lo que sale del teléfono` },
       {
         type: `p`,
-        text: `Storlit no envía datos por su cuenta. Solo sale algo cuando tú lo decides:`,
+        text: `Storlit no envía datos de tu biblioteca ni de lo que escuchas. Solo sale algo en estos casos:`,
       },
       {
         type: `table`,
         headers: [`Cuándo`, `Qué pasa`],
         rows: [
+          [
+            `Para Storlit Plus`,
+            `Cuando abres la app, compras o restauras una compra, la app consulta a RevenueCat si tienes Storlit Plus. Ver «Compras de Storlit Plus», más abajo.`,
+          ],
           [
             `Si tocas «Escríbenos»`,
             `La app abre tu app de correo con un mensaje ya armado que incluye la versión de la app, la versión del sistema y el idioma. El correo lo envías tú, y puedes leerlo y cambiarlo antes. Si lo envías, Natalia lo usa solo para responderte y resolver el problema.`,
@@ -79,6 +86,31 @@ export const storlitDocs = {
         type: `p`,
         text: `No vendemos datos, no hay publicidad y no hay seguimiento entre apps.`,
       },
+      { type: `h2`, text: `Compras de Storlit Plus` },
+      {
+        type: `p`,
+        text: `Storlit Plus es un pago único que se hace con **Google Play**. Google cobra y maneja tus datos de pago según su propia política: Natalia nunca ve tu tarjeta ni tu nombre.`,
+      },
+      {
+        type: `p`,
+        text: `Para comprobar la compra y devolvértela si reinstalas la app, Storlit usa **RevenueCat**, un servicio que trabaja por encargo de Natalia. RevenueCat recibe:`,
+      },
+      {
+        type: `ul`,
+        items: [
+          `Un identificador anónimo que se crea en cada instalación. No es tu nombre, tu email ni tu cuenta de Google.`,
+          `Tu historial de compras de Storlit: qué compraste, cuándo y el comprobante de Google Play.`,
+          `La versión de la app y del sistema, y el país aproximado según tu conexión.`,
+        ],
+      },
+      {
+        type: `p`,
+        text: `Se usa solo para saber si tienes Storlit Plus, restaurarlo y que Natalia vea cuántas compras hubo. Viaja cifrado y RevenueCat lo guarda según su política de privacidad (revenuecat.com/privacy). Los datos de tu biblioteca y de lo que escuchas no se envían.`,
+      },
+      {
+        type: `p`,
+        text: `Al instalar la app de nuevo, la primera vez que la abres se le pregunta a Google Play qué compraste con tu cuenta, para devolverte Storlit Plus sin que tengas que hacer nada.`,
+      },
       { type: `h2`, text: `Lo que no pedimos` },
       {
         type: `p`,
@@ -92,7 +124,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Tus derechos` },
       {
         type: `p`,
-        text: `Tus datos están solo en tu teléfono, así que los manejas tú: puedes borrar marcadores, eliminar libros de la biblioteca o borrar la app para eliminar todo. Si nos escribiste y quieres que borremos ese correo, pídelo a la misma dirección.`,
+        text: `Tu biblioteca y tu avance están solo en tu teléfono, así que los manejas tú: puedes borrar marcadores, eliminar libros de la biblioteca o borrar la app para eliminar todo. Si nos escribiste y quieres que borremos ese correo, o quieres que se borre el registro de tu compra en RevenueCat, pídelo a la misma dirección. Borrar ese registro no anula la compra: sigue en tu cuenta de Google Play y se puede restaurar.`,
       },
       {
         type: `p`,
@@ -108,13 +140,15 @@ export const storlitDocs = {
 
   privacy: {
     title: `Storlit Privacy Policy`,
-    updated: `Last updated: December 8, 2026.`,
+    updated: `Last updated: December 9, 2026.`,
     altLangPath: `/storlit/privacidad`,
     altLangLabel: `Español`,
+    otherDocPath: `/storlit/terms`,
+    otherDocLabel: `Terms of Use`,
     blocks: [
       {
         type: `p`,
-        text: `Storlit is an audiobook player for your own files. It has no accounts, shows no ads, doesn’t measure how you use the app, and doesn’t connect to any Storlit server. This policy explains what is stored on your phone and what can leave it.`,
+        text: `Storlit is an audiobook player for your own files. It has no accounts, shows no ads, and doesn’t measure how you use the app. It only connects to the internet for Storlit Plus purchases. This policy explains what is stored on your phone and what can leave it.`,
       },
       {
         type: `p`,
@@ -144,6 +178,7 @@ export const storlitDocs = {
           `Your library: the title, author, cover and chapters the app reads from each file, and where each file is on your phone.`,
           `Where you are in each book, which chapters you’ve finished, each book’s speed, and your bookmarks.`,
           `Your preferences: language, appearance, library order, how far the skip buttons jump, your default speed, your sleep timer minutes, and whether you’ve seen the welcome guide.`,
+          `If you bought Storlit Plus, a copy of that purchase, so the app doesn’t have to ask the store every time you open it.`,
         ],
       },
       {
@@ -161,12 +196,16 @@ export const storlitDocs = {
       { type: `h2`, text: `What leaves your phone` },
       {
         type: `p`,
-        text: `Storlit doesn’t send any data on its own. Something only leaves your phone when you decide:`,
+        text: `Storlit doesn’t send data about your library or what you listen to. Something only leaves your phone in these cases:`,
       },
       {
         type: `table`,
         headers: [`When`, `What happens`],
         rows: [
+          [
+            `For Storlit Plus`,
+            `When you open the app, buy or restore a purchase, the app checks with RevenueCat whether you have Storlit Plus. See “Storlit Plus purchases” below.`,
+          ],
           [
             `If you tap “Write to us”`,
             `The app opens your email app with a ready-made message that includes the app version, the system version and the language. You send the email yourself, and you can read and change it first. If you send it, Natalia uses it only to reply and fix the problem.`,
@@ -181,6 +220,31 @@ export const storlitDocs = {
         type: `p`,
         text: `We don’t sell data, there are no ads, and there’s no tracking across apps.`,
       },
+      { type: `h2`, text: `Storlit Plus purchases` },
+      {
+        type: `p`,
+        text: `Storlit Plus is a one-time payment made through **Google Play**. Google charges you and handles your payment details under its own policy: Natalia never sees your card or your name.`,
+      },
+      {
+        type: `p`,
+        text: `To check the purchase and give it back to you if you reinstall, Storlit uses **RevenueCat**, a service that works on Natalia’s behalf. RevenueCat receives:`,
+      },
+      {
+        type: `ul`,
+        items: [
+          `An anonymous ID created for each install. It isn’t your name, your email or your Google account.`,
+          `Your Storlit purchase history: what you bought, when, and the Google Play receipt.`,
+          `The app and system versions, and your approximate country based on your connection.`,
+        ],
+      },
+      {
+        type: `p`,
+        text: `It’s used only to know whether you have Storlit Plus, restore it, and let Natalia see how many purchases there were. It travels encrypted, and RevenueCat keeps it under its privacy policy (revenuecat.com/privacy). Your library and what you listen to aren’t sent.`,
+      },
+      {
+        type: `p`,
+        text: `When you reinstall the app, the first time you open it the app asks Google Play what you bought with your account, so you get Storlit Plus back without doing anything.`,
+      },
       { type: `h2`, text: `What we don’t ask for` },
       {
         type: `p`,
@@ -194,7 +258,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Your rights` },
       {
         type: `p`,
-        text: `Your data lives only on your phone, so you’re in control: you can delete bookmarks, remove books from your library, or delete the app to erase everything. If you wrote to us and want that email deleted, ask at the same address.`,
+        text: `Your library and progress live only on your phone, so you’re in control: you can delete bookmarks, remove books from your library, or delete the app to erase everything. If you wrote to us and want that email deleted, or want your purchase record at RevenueCat deleted, ask at the same address. Deleting that record doesn’t cancel the purchase: it stays in your Google Play account and can be restored.`,
       },
       {
         type: `p`,
@@ -204,6 +268,204 @@ export const storlitDocs = {
       {
         type: `p`,
         text: `If the app ever sends data it doesn’t send today (for example, to detect errors or keep a cloud copy), this policy will be updated **before** that’s turned on.`,
+      },
+    ],
+  },
+
+  terminos: {
+    title: `Términos de uso de Storlit`,
+    updated: `Última actualización: 9 de diciembre de 2026.`,
+    altLangPath: `/storlit/terms`,
+    altLangLabel: `English`,
+    otherDocPath: `/storlit/privacidad`,
+    otherDocLabel: `Política de privacidad`,
+    blocks: [
+      {
+        type: `p`,
+        text: `Storlit («la app») es un reproductor de audiolibros para los archivos que ya tienes en tu teléfono. La desarrolla y la opera **Natalia Vega**, persona física, desde Argentina. Es un proyecto personal: no hay una empresa detrás ni un equipo de soporte.`,
+      },
+      {
+        type: `p`,
+        text: `Al instalar o usar la app aceptas estos términos, en la medida en que la ley lo permita. Las leyes de defensa del consumidor de Argentina y de tu país pueden limitar o dejar sin efecto alguna de estas cláusulas; si es así, prevalecen esas leyes. En pagos y reembolsos mandan las reglas de Google Play.`,
+      },
+      {
+        type: `p`,
+        text: `Si este texto y la versión en inglés no dicen lo mismo, vale el español, salvo que una norma obligatoria de tu país diga otra cosa.`,
+      },
+      { type: `h2`, text: `1. Qué es la app` },
+      {
+        type: `p`,
+        text: `Storlit reproduce los audiolibros que eliges: retoma donde quedaste, muestra los capítulos, guarda marcadores y tiene velocidad y temporizador. **No vende ni presta audiolibros**: no trae contenido propio.`,
+      },
+      { type: `h2`, text: `2. Tus archivos` },
+      {
+        type: `p`,
+        text: `Eres responsable de tener derecho a escuchar los archivos que abres en la app. Storlit no quita protecciones anticopia ni sirve para conseguir audiolibros. Los archivos siguen siendo tuyos y quedan donde estaban: la app solo los copia, mueve o borra cuando tú se lo pides.`,
+      },
+      { type: `h2`, text: `3. Lo gratis y Storlit Plus` },
+      {
+        type: `p`,
+        text: `La app gratis incluye todo lo necesario para escuchar: la biblioteca, retomar donde quedaste, capítulos, marcadores, los atajos de velocidad (1×, 1.5× y 2×) y el temporizador de 15 minutos o al terminar el capítulo.`,
+      },
+      {
+        type: `p`,
+        text: `**Storlit Plus** es un pago único, sin suscripción, que se hace con Google Play. Hoy desbloquea:`,
+      },
+      {
+        type: `ul`,
+        items: [
+          `Cualquier velocidad, de 0.5× a 3×.`,
+          `El temporizador con la duración que quieras.`,
+          `Que el volumen baje de a poco antes de pausar.`,
+        ],
+      },
+      {
+        type: `p`,
+        text: `Si más adelante se suman funciones a Storlit Plus, quien ya lo compró las recibe sin pagar de nuevo. Pero la compra no obliga a publicar funciones nuevas ni a hacerlo con un ritmo fijo. La tienda muestra el precio en tu moneda antes de comprar.`,
+      },
+      {
+        type: `p`,
+        text: `**Storlit Plus no es «de por vida»**: dura mientras la app siga publicada y funcione en tu teléfono. Si la app deja de publicarse, la compra no da por sí sola derecho a una compensación más allá de lo que exijan la ley o la tienda.`,
+      },
+      {
+        type: `p`,
+        text: `Los reembolsos los decide **Google Play**, según sus reglas y la ley que corresponda. Storlit no gestiona reembolsos propios. Si una compra se reembolsa, Storlit Plus deja de estar activo.`,
+      },
+      {
+        type: `p`,
+        text: `La compra queda en tu cuenta de Google. Si reinstalas la app o cambias de teléfono con la misma cuenta, Storlit Plus vuelve solo la primera vez que abres la app, y también puedes tocar «Restaurar compra».`,
+      },
+      { type: `h2`, text: `4. Tu biblioteca queda en el teléfono` },
+      {
+        type: `p`,
+        text: `Tu biblioteca, por dónde vas en cada libro, tus marcadores y tus preferencias se guardan **solo en tu teléfono**. Si borras la app, eso **se pierde** (tus archivos de audio no). No hay copia en la nube ni forma de pasarlo a otro teléfono; si algún día existe, se explicará aquí y en la política de privacidad antes de activarlo.`,
+      },
+      { type: `h2`, text: `5. Disponibilidad y cambios en la app` },
+      {
+        type: `p`,
+        text: `La app funciona sin conexión, salvo para comprar o restaurar Storlit Plus. Depende de tu teléfono, de su sistema y de los formatos que pueda leer; no se garantiza que funcione con todos los archivos ni en todos los teléfonos.`,
+      },
+      {
+        type: `p`,
+        text: `Natalia puede cambiar o discontinuar la app o alguna función, con el aviso que exijan la ley y la tienda. Lo que incluye Storlit Plus no se quita a quien ya lo compró mientras la app siga publicada, salvo que lo exijan la ley, la tienda o un cambio del sistema que lo haga imposible.`,
+      },
+      { type: `h2`, text: `6. Responsabilidad` },
+      {
+        type: `p`,
+        text: `La app se ofrece tal como está. En la medida en que la ley lo permita, Natalia no responde por daños indirectos, por la pérdida de datos guardados en el teléfono ni por ganancias que se dejen de obtener. Este límite no anula los derechos que la ley no permite renunciar, incluidos los de defensa del consumidor.`,
+      },
+      { type: `h2`, text: `7. Cambios en estos términos` },
+      {
+        type: `p`,
+        text: `Estos términos pueden actualizarse. Si un cambio es importante (por ejemplo, nuevos tipos de compra o datos que salgan del teléfono), el texto nuevo se publica en esta página **antes** de que el cambio entre en vigor. Donde la ley exija un aviso más claro, se da ese aviso.`,
+      },
+      { type: `h2`, text: `8. Ley aplicable y contacto` },
+      {
+        type: `p`,
+        text: `Estos términos se rigen por las leyes de la **República Argentina**. Para cualquier reclamo es competente el tribunal que corresponda según las normas de defensa del consumidor y el domicilio de la desarrolladora. También pueden aplicarse las normas obligatorias de tu país y las reglas de la tienda.`,
+      },
+      {
+        type: `p`,
+        text: `Para consultas: ${CONTACT_EMAIL}.`,
+      },
+    ],
+  },
+
+  terms: {
+    title: `Storlit Terms of Use`,
+    updated: `Last updated: December 9, 2026.`,
+    altLangPath: `/storlit/terminos`,
+    altLangLabel: `Español`,
+    otherDocPath: `/storlit/privacy`,
+    otherDocLabel: `Privacy Policy`,
+    blocks: [
+      {
+        type: `p`,
+        text: `Storlit (“the app”) is an audiobook player for the files you already have on your phone. It’s built and run by **Natalia Vega**, an individual based in Argentina. It’s a personal project: there’s no company behind it and no support team.`,
+      },
+      {
+        type: `p`,
+        text: `By installing or using the app, you accept these terms to the extent the law allows. Consumer-protection laws in Argentina and in your country may limit or override some of these clauses; where they do, those laws prevail. Payments and refunds follow Google Play’s rules.`,
+      },
+      {
+        type: `p`,
+        text: `If this text and the Spanish version differ, the Spanish version applies, unless a mandatory rule in your country says otherwise.`,
+      },
+      { type: `h2`, text: `1. What the app is` },
+      {
+        type: `p`,
+        text: `Storlit plays the audiobooks you choose: it picks up where you left off, shows chapters, keeps bookmarks, and has speed and a sleep timer. **It doesn’t sell or lend audiobooks**: it comes with no content of its own.`,
+      },
+      { type: `h2`, text: `2. Your files` },
+      {
+        type: `p`,
+        text: `You’re responsible for having the right to listen to the files you open in the app. Storlit doesn’t remove copy protection and isn’t a way to get audiobooks. Your files stay yours and stay where they were: the app only copies, moves or deletes them when you ask it to.`,
+      },
+      { type: `h2`, text: `3. What’s free and Storlit Plus` },
+      {
+        type: `p`,
+        text: `The free app includes everything you need to listen: your library, picking up where you left off, chapters, bookmarks, the speed shortcuts (1×, 1.5× and 2×), and a sleep timer of 15 minutes or until the end of the chapter.`,
+      },
+      {
+        type: `p`,
+        text: `**Storlit Plus** is a one-time payment, with no subscription, made through Google Play. Today it unlocks:`,
+      },
+      {
+        type: `ul`,
+        items: [
+          `Any speed, from 0.5× to 3×.`,
+          `A sleep timer as long as you like.`,
+          `The volume fading out before it pauses.`,
+        ],
+      },
+      {
+        type: `p`,
+        text: `If features are added to Storlit Plus later, anyone who already bought it gets them without paying again. But the purchase doesn’t require new features to be released, or released on a set schedule. The store shows the price in your currency before you buy.`,
+      },
+      {
+        type: `p`,
+        text: `**Storlit Plus isn’t “lifetime”**: it lasts as long as the app is published and works on your phone. If the app stops being published, the purchase alone doesn’t entitle you to compensation beyond what the law or the store requires.`,
+      },
+      {
+        type: `p`,
+        text: `Refunds are decided by **Google Play**, under its rules and the applicable law. Storlit doesn’t handle refunds itself. If a purchase is refunded, Storlit Plus stops being active.`,
+      },
+      {
+        type: `p`,
+        text: `The purchase stays in your Google account. If you reinstall the app or switch phones with the same account, Storlit Plus comes back on its own the first time you open the app, and you can also tap “Restore purchase”.`,
+      },
+      { type: `h2`, text: `4. Your library stays on your phone` },
+      {
+        type: `p`,
+        text: `Your library, where you are in each book, your bookmarks and your preferences are stored **only on your phone**. If you delete the app, they’re **lost** (your audio files aren’t). There’s no cloud copy and no way to move them to another phone; if that ever exists, it’ll be explained here and in the privacy policy before it’s turned on.`,
+      },
+      { type: `h2`, text: `5. Availability and changes to the app` },
+      {
+        type: `p`,
+        text: `The app works offline, except to buy or restore Storlit Plus. It depends on your phone, its system and the formats it can read; it isn’t guaranteed to work with every file or on every phone.`,
+      },
+      {
+        type: `p`,
+        text: `Natalia may change or discontinue the app or a feature, with the notice the law and the store require. What Storlit Plus includes won’t be taken away from people who bought it while the app is published, unless the law, the store, or a system change that makes it impossible requires it.`,
+      },
+      { type: `h2`, text: `6. Liability` },
+      {
+        type: `p`,
+        text: `The app is provided as is. To the extent the law allows, Natalia isn’t liable for indirect damages, loss of data stored on the phone, or lost profits. This limit doesn’t override rights the law doesn’t let you waive, including consumer-protection rights.`,
+      },
+      { type: `h2`, text: `7. Changes to these terms` },
+      {
+        type: `p`,
+        text: `These terms may be updated. If a change is significant (for example, new kinds of purchases, or data leaving the phone), the new text is published on this page **before** the change takes effect. Where the law requires clearer notice, that notice is given.`,
+      },
+      { type: `h2`, text: `8. Governing law and contact` },
+      {
+        type: `p`,
+        text: `These terms are governed by the laws of the **Argentine Republic**. Any claim goes to the court that has jurisdiction under consumer-protection rules and the developer’s domicile. Mandatory rules of your country and the store’s rules may also apply.`,
+      },
+      {
+        type: `p`,
+        text: `For questions: ${CONTACT_EMAIL}.`,
       },
     ],
   },

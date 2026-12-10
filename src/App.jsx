@@ -184,9 +184,9 @@ const App = () => {
             <Route element={<LegalDoc docId="terminos" />} path="terminos" />
             <Route element={<LegalDoc docId="terms" />} path="terms" />
           </Route>
-          {/* Storlit solo tiene política de privacidad: /storlit lleva directo a ella. */}
+          {/* Storlit no tiene página de inicio: /storlit lleva directo a la política de privacidad. */}
           <Route
-            element={<SusurrusLayout title={`Storlit — Privacidad`} />}
+            element={<SusurrusLayout title={`Storlit — Legales`} />}
             path="/storlit"
           >
             <Route element={<Navigate replace to="privacidad" />} index />
@@ -211,6 +211,28 @@ const App = () => {
                 />
               }
               path="privacy"
+            />
+            <Route
+              element={
+                <LegalDoc
+                  brand="Storlit"
+                  docId="terminos"
+                  docs={storlitDocs}
+                  homePath={null}
+                />
+              }
+              path="terminos"
+            />
+            <Route
+              element={
+                <LegalDoc
+                  brand="Storlit"
+                  docId="terms"
+                  docs={storlitDocs}
+                  homePath={null}
+                />
+              }
+              path="terms"
             />
           </Route>
           <Route
