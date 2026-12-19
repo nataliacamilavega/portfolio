@@ -6,7 +6,7 @@ import { CONTACT_EMAIL } from "../Susurrus/content";
 export const storlitDocs = {
   privacidad: {
     title: `Política de privacidad de Storlit`,
-    updated: `Última actualización: 9 de diciembre de 2026.`,
+    updated: `Última actualización: 12 de diciembre de 2026.`,
     altLangPath: `/storlit/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/terminos`,
@@ -77,6 +77,10 @@ export const storlitDocs = {
             `La app abre tu app de correo con un mensaje ya armado que incluye la versión de la app, la versión del sistema y el idioma. El correo lo envías tú, y puedes leerlo y cambiarlo antes. Si lo envías, Natalia lo usa solo para responderte y resolver el problema.`,
           ],
           [
+            `Si detectas capítulos escuchando la voz`,
+            `La primera vez, la app descarga un modelo de voz de unos 40 MB desde alphacephei.com, el sitio de Vosk, la herramienta de reconocimiento de voz que usa. Como en cualquier descarga, ese sitio ve tu dirección IP; no recibe nada de tu biblioteca ni de tu audio. El audio se analiza en tu teléfono y no sale de él. Puedes borrar el modelo cuando quieras desde Ajustes → Modelos de voz.`,
+          ],
+          [
             `Al instalar y actualizar`,
             `Google Play se encarga de la descarga y las actualizaciones de la app, y trata los datos de tu cuenta según sus propias políticas.`,
           ],
@@ -140,7 +144,7 @@ export const storlitDocs = {
 
   privacy: {
     title: `Storlit Privacy Policy`,
-    updated: `Last updated: December 9, 2026.`,
+    updated: `Last updated: December 12, 2026.`,
     altLangPath: `/storlit/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/terms`,
@@ -211,6 +215,10 @@ export const storlitDocs = {
             `The app opens your email app with a ready-made message that includes the app version, the system version and the language. You send the email yourself, and you can read and change it first. If you send it, Natalia uses it only to reply and fix the problem.`,
           ],
           [
+            `If you detect chapters by voice`,
+            `The first time, the app downloads a voice model of about 40 MB from alphacephei.com, the site of Vosk, the speech-recognition tool it uses. As with any download, that site sees your IP address; it receives nothing about your library or your audio. The audio is analyzed on your phone and never leaves it. You can delete the model anytime from Settings → Voice models.`,
+          ],
+          [
             `When you install and update`,
             `Google Play handles downloading and updating the app, and treats your account data under its own policies.`,
           ],
@@ -274,7 +282,7 @@ export const storlitDocs = {
 
   terminos: {
     title: `Términos de uso de Storlit`,
-    updated: `Última actualización: 9 de diciembre de 2026.`,
+    updated: `Última actualización: 12 de diciembre de 2026.`,
     altLangPath: `/storlit/terms`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/privacidad`,
@@ -343,7 +351,7 @@ export const storlitDocs = {
       { type: `h2`, text: `5. Disponibilidad y cambios en la app` },
       {
         type: `p`,
-        text: `La app funciona sin conexión, salvo para comprar o restaurar Storlit Plus. Depende de tu teléfono, de su sistema y de los formatos que pueda leer; no se garantiza que funcione con todos los archivos ni en todos los teléfonos.`,
+        text: `La app funciona sin conexión, salvo para comprar o restaurar Storlit Plus y para descargar, la primera vez, el modelo de voz que detecta capítulos. Depende de tu teléfono, de su sistema y de los formatos que pueda leer; no se garantiza que funcione con todos los archivos ni en todos los teléfonos.`,
       },
       {
         type: `p`,
@@ -373,7 +381,7 @@ export const storlitDocs = {
 
   terms: {
     title: `Storlit Terms of Use`,
-    updated: `Last updated: December 9, 2026.`,
+    updated: `Last updated: December 12, 2026.`,
     altLangPath: `/storlit/terminos`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/privacy`,
@@ -442,7 +450,7 @@ export const storlitDocs = {
       { type: `h2`, text: `5. Availability and changes to the app` },
       {
         type: `p`,
-        text: `The app works offline, except to buy or restore Storlit Plus. It depends on your phone, its system and the formats it can read; it isn’t guaranteed to work with every file or on every phone.`,
+        text: `The app works offline, except to buy or restore Storlit Plus and to download, the first time, the voice model that detects chapters. It depends on your phone, its system and the formats it can read; it isn’t guaranteed to work with every file or on every phone.`,
       },
       {
         type: `p`,
