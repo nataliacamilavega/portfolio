@@ -6,7 +6,7 @@ import { CONTACT_EMAIL } from "../Susurrus/content";
 export const storlitDocs = {
   privacidad: {
     title: `Política de privacidad de Storlit`,
-    updated: `Última actualización: 12 de diciembre de 2026.`,
+    updated: `Última actualización: 23 de diciembre de 2026.`,
     altLangPath: `/storlit/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/terminos`,
@@ -14,7 +14,7 @@ export const storlitDocs = {
     blocks: [
       {
         type: `p`,
-        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas, no muestra publicidad y no mide cómo usas la app. Solo se conecta a internet para las compras de Storlit Plus. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
+        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas, no muestra publicidad y no mide cómo usas la app. Solo se conecta a internet para las compras de Storlit Plus y para descargar el modelo de voz que detecta capítulos, si usas esa función. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
       },
       {
         type: `p`,
@@ -31,7 +31,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `**Tus archivos no se suben a ningún lado ni se comparten con nadie.**`,
+        text: `**La app no sube tus archivos a ningún lado.** Solo sale un fragmento de audio si tú decides compartirlo.`,
       },
       { type: `h2`, text: `Lo que se guarda en tu teléfono` },
       {
@@ -41,8 +41,9 @@ export const storlitDocs = {
       {
         type: `ul`,
         items: [
-          `Tu biblioteca: el título, el autor, la tapa y los capítulos que la app lee de cada archivo, y dónde está cada archivo en el teléfono.`,
-          `Por dónde vas en cada libro, qué capítulos terminaste, la velocidad de cada libro y tus marcadores.`,
+          `Tu biblioteca: el título, el autor, la tapa y los capítulos que la app lee de cada archivo, y dónde está cada archivo en el teléfono. También lo que cambias o agregas tú: títulos, tapas, capítulos y sagas.`,
+          `Por dónde vas en cada libro, qué capítulos terminaste, la velocidad de cada libro y tus marcadores con sus notas.`,
+          `Cuánto escuchas cada día de cada libro, para mostrarte tus estadísticas. Se guarda aunque no tengas Storlit Plus, y sigue contando si eliminas el libro de la biblioteca.`,
           `Tus preferencias: idioma, apariencia, orden de la biblioteca, cuánto saltan los botones para adelantar y retroceder, la velocidad por defecto, los minutos del temporizador y si ya viste la guía de inicio.`,
           `Si compraste Storlit Plus, una copia de esa compra, para no tener que preguntarle a la tienda cada vez que abres la app.`,
         ],
@@ -79,6 +80,10 @@ export const storlitDocs = {
           [
             `Si detectas capítulos escuchando la voz`,
             `La primera vez, la app descarga un modelo de voz de unos 40 MB desde alphacephei.com, el sitio de Vosk, la herramienta de reconocimiento de voz que usa. Como en cualquier descarga, ese sitio ve tu dirección IP; no recibe nada de tu biblioteca ni de tu audio. El audio se analiza en tu teléfono y no sale de él. Puedes borrar el modelo cuando quieras desde Ajustes → Modelos de voz.`,
+          ],
+          [
+            `Si compartes algo`,
+            `Cuando compartes tus marcadores, un fragmento de audio o la imagen de tus estadísticas, la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
           ],
           [
             `Al instalar y actualizar`,
@@ -144,7 +149,7 @@ export const storlitDocs = {
 
   privacy: {
     title: `Storlit Privacy Policy`,
-    updated: `Last updated: December 12, 2026.`,
+    updated: `Last updated: December 23, 2026.`,
     altLangPath: `/storlit/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/terms`,
@@ -152,7 +157,7 @@ export const storlitDocs = {
     blocks: [
       {
         type: `p`,
-        text: `Storlit is an audiobook player for your own files. It has no accounts, shows no ads, and doesn’t measure how you use the app. It only connects to the internet for Storlit Plus purchases. This policy explains what is stored on your phone and what can leave it.`,
+        text: `Storlit is an audiobook player for your own files. It has no accounts, shows no ads, and doesn’t measure how you use the app. It only connects to the internet for Storlit Plus purchases and to download the voice model that detects chapters, if you use that feature. This policy explains what is stored on your phone and what can leave it.`,
       },
       {
         type: `p`,
@@ -169,7 +174,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `**Your files are never uploaded or shared with anyone.**`,
+        text: `**The app never uploads your files.** An audio clip only leaves your phone if you choose to share it.`,
       },
       { type: `h2`, text: `What is stored on your phone` },
       {
@@ -179,8 +184,9 @@ export const storlitDocs = {
       {
         type: `ul`,
         items: [
-          `Your library: the title, author, cover and chapters the app reads from each file, and where each file is on your phone.`,
-          `Where you are in each book, which chapters you’ve finished, each book’s speed, and your bookmarks.`,
+          `Your library: the title, author, cover and chapters the app reads from each file, and where each file is on your phone. Also what you change or add yourself: titles, covers, chapters and series.`,
+          `Where you are in each book, which chapters you’ve finished, each book’s speed, and your bookmarks with their notes.`,
+          `How long you listen to each book each day, to show you your stats. It’s kept even if you don’t have Storlit Plus, and it still counts if you remove the book from your library.`,
           `Your preferences: language, appearance, library order, how far the skip buttons jump, your default speed, your sleep timer minutes, and whether you’ve seen the welcome guide.`,
           `If you bought Storlit Plus, a copy of that purchase, so the app doesn’t have to ask the store every time you open it.`,
         ],
@@ -217,6 +223,10 @@ export const storlitDocs = {
           [
             `If you detect chapters by voice`,
             `The first time, the app downloads a voice model of about 40 MB from alphacephei.com, the site of Vosk, the speech-recognition tool it uses. As with any download, that site sees your IP address; it receives nothing about your library or your audio. The audio is analyzed on your phone and never leaves it. You can delete the model anytime from Settings → Voice models.`,
+          ],
+          [
+            `If you share something`,
+            `When you share your bookmarks, an audio clip or the image of your stats, the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
           ],
           [
             `When you install and update`,
