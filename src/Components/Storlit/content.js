@@ -54,7 +54,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `Nada de esto se envía a Natalia ni a un servidor de Storlit. **Si borras la app, se borra todo**, menos tus archivos de audio, que quedan donde estaban.`,
+        text: `Nada de esto se envía a Natalia ni a un servidor de Storlit. **Si borras la app, se borra todo**, menos tus archivos de audio y las copias de tu biblioteca que hayas guardado, que quedan donde estaban.`,
       },
       {
         type: `p`,
@@ -84,6 +84,10 @@ export const storlitDocs = {
           [
             `Si compartes algo`,
             `Cuando compartes tus marcadores, un fragmento de audio o la imagen de tus estadísticas, la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
+          ],
+          [
+            `Si guardas una copia de tu biblioteca`,
+            `Desde Ajustes → Copia de seguridad, la app crea un archivo con los datos de tus libros (también los nombres de los archivos), tu avance, capítulos, marcadores con sus notas, sagas, tapas que elegiste y estadísticas. No incluye tus audios. **No es una copia en la nube de Storlit**: el archivo se guarda solo donde tú elijas y Natalia no lo recibe. Si eliges un servicio como Google Drive, vale la política de ese servicio. El archivo no está cifrado: quien lo tenga puede leerlo.`,
           ],
           [
             `Al instalar y actualizar`,
@@ -133,7 +137,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Tus derechos` },
       {
         type: `p`,
-        text: `Tu biblioteca y tu avance están solo en tu teléfono, así que los manejas tú: puedes borrar marcadores, eliminar libros de la biblioteca o borrar la app para eliminar todo. Si nos escribiste y quieres que borremos ese correo, o quieres que se borre el registro de tu compra en RevenueCat, pídelo a la misma dirección. Borrar ese registro no anula la compra: sigue en tu cuenta de Google Play y se puede restaurar.`,
+        text: `Tu biblioteca y tu avance están en tu teléfono y en las copias que tú guardes, así que los manejas tú: puedes borrar marcadores, eliminar libros de la biblioteca o borrar la app para eliminar todo. Las copias que guardaste las borras tú, donde las hayas puesto. Si nos escribiste y quieres que borremos ese correo, o quieres que se borre el registro de tu compra en RevenueCat, pídelo a la misma dirección. Borrar ese registro no anula la compra: sigue en tu cuenta de Google Play y se puede restaurar.`,
       },
       {
         type: `p`,
@@ -197,7 +201,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `None of this is sent to Natalia or to a Storlit server. **If you delete the app, all of it is deleted**, except your audio files, which stay where they were.`,
+        text: `None of this is sent to Natalia or to a Storlit server. **If you delete the app, all of it is deleted**, except your audio files and any library backups you saved, which stay where they were.`,
       },
       {
         type: `p`,
@@ -227,6 +231,10 @@ export const storlitDocs = {
           [
             `If you share something`,
             `When you share your bookmarks, an audio clip or the image of your stats, the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
+          ],
+          [
+            `If you save a backup of your library`,
+            `From Settings → Backup, the app creates a file with your books’ details (including file names), your progress, chapters, bookmarks with their notes, series, covers you chose and stats. It doesn’t include your audio. **It isn’t a Storlit cloud backup**: the file is saved only where you choose, and Natalia doesn’t receive it. If you choose a service like Google Drive, that service’s policy applies. The file isn’t encrypted: anyone who has it can read it.`,
           ],
           [
             `When you install and update`,
@@ -276,7 +284,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Your rights` },
       {
         type: `p`,
-        text: `Your library and progress live only on your phone, so you’re in control: you can delete bookmarks, remove books from your library, or delete the app to erase everything. If you wrote to us and want that email deleted, or want your purchase record at RevenueCat deleted, ask at the same address. Deleting that record doesn’t cancel the purchase: it stays in your Google Play account and can be restored.`,
+        text: `Your library and progress live on your phone and in any backups you save, so you’re in control: you can delete bookmarks, remove books from your library, or delete the app to erase everything. Backups you saved are yours to delete, wherever you put them. If you wrote to us and want that email deleted, or want your purchase record at RevenueCat deleted, ask at the same address. Deleting that record doesn’t cancel the purchase: it stays in your Google Play account and can be restored.`,
       },
       {
         type: `p`,
@@ -292,7 +300,7 @@ export const storlitDocs = {
 
   terminos: {
     title: `Términos de uso de Storlit`,
-    updated: `Última actualización: 12 de diciembre de 2026.`,
+    updated: `Última actualización: 23 de diciembre de 2026.`,
     altLangPath: `/storlit/terms`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/privacidad`,
@@ -356,7 +364,7 @@ export const storlitDocs = {
       { type: `h2`, text: `4. Tu biblioteca queda en el teléfono` },
       {
         type: `p`,
-        text: `Tu biblioteca, por dónde vas en cada libro, tus marcadores y tus preferencias se guardan **solo en tu teléfono**. Si borras la app, eso **se pierde** (tus archivos de audio no). No hay copia en la nube ni forma de pasarlo a otro teléfono; si algún día existe, se explicará aquí y en la política de privacidad antes de activarlo.`,
+        text: `Tu biblioteca, por dónde vas en cada libro, tus marcadores y tus preferencias se guardan **solo en tu teléfono**. Si borras la app, eso **se pierde** (tus archivos de audio no). **Storlit no tiene copia en la nube** ni guarda nada por ti. Para no perderlo o pasarlo a otro teléfono, puedes guardar gratis una copia en un archivo desde Ajustes → Copia de seguridad, si tu versión de la app la incluye. Esa copia no se actualiza sola, no lleva tus archivos de audio ni tus preferencias, y cuidarla depende de ti. Si algún día hay copia en la nube, se explicará aquí y en la política de privacidad antes de activarla.`,
       },
       { type: `h2`, text: `5. Disponibilidad y cambios en la app` },
       {
@@ -391,7 +399,7 @@ export const storlitDocs = {
 
   terms: {
     title: `Storlit Terms of Use`,
-    updated: `Last updated: December 12, 2026.`,
+    updated: `Last updated: December 23, 2026.`,
     altLangPath: `/storlit/terminos`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/privacy`,
@@ -455,7 +463,7 @@ export const storlitDocs = {
       { type: `h2`, text: `4. Your library stays on your phone` },
       {
         type: `p`,
-        text: `Your library, where you are in each book, your bookmarks and your preferences are stored **only on your phone**. If you delete the app, they’re **lost** (your audio files aren’t). There’s no cloud copy and no way to move them to another phone; if that ever exists, it’ll be explained here and in the privacy policy before it’s turned on.`,
+        text: `Your library, where you are in each book, your bookmarks and your preferences are stored **only on your phone**. If you delete the app, they’re **lost** (your audio files aren’t). **Storlit has no cloud backup** and doesn’t keep anything for you. To avoid losing them, or to move them to another phone, you can save a free backup to a file from Settings → Backup, if your version of the app includes it. That backup doesn’t update itself, doesn’t include your audio files or your preferences, and is yours to look after. If there’s ever a cloud backup, it’ll be explained here and in the privacy policy before it’s turned on.`,
       },
       { type: `h2`, text: `5. Availability and changes to the app` },
       {
