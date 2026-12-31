@@ -75,7 +75,7 @@ const SusurrusIndex = () => (
     <Title>Documentos</Title>
     <Lead>
       Algo que descubrir. Política de privacidad y términos de uso, en español e
-      inglés. La URL de privacidad es la que usa Google Play.
+      inglés.
     </Lead>
     <List>
       <li>
