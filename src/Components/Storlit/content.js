@@ -366,7 +366,7 @@ export const storlitDocs = {
       {
         type: `ul`,
         items: [
-          `Cualquier velocidad, de 0.5× a 3×, saltear silencios y el realce de voz.`,
+          `Cualquier velocidad, de 0.5× a 3×, saltar silencios y el realce de voz.`,
           `El temporizador con la duración que quieras, y que el volumen baje poco a poco antes de pausar.`,
           `Detectar los capítulos de un libro que no los trae, y crear y editar los capítulos.`,
           `Las tapas a tu gusto (el diseño, el color o tu propia imagen), el color de acento y la biblioteca en lista.`,
