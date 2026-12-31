@@ -6,7 +6,7 @@ import { CONTACT_EMAIL } from "../Susurrus/content";
 export const storlitDocs = {
   privacidad: {
     title: `Política de privacidad de Storlit`,
-    updated: `Última actualización: 30 de diciembre de 2026.`,
+    updated: `Última actualización: 31 de diciembre de 2026.`,
     altLangPath: `/storlit/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/terminos`,
@@ -14,7 +14,7 @@ export const storlitDocs = {
     blocks: [
       {
         type: `p`,
-        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas, no muestra publicidad y no mide cómo usas la app. Solo se conecta a internet para las compras de Storlit Plus, para las propinas y para descargar el modelo de voz que detecta capítulos, si usas esa función. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
+        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas y no muestra publicidad. Las versiones que incluyen Google Analytics miden cómo se usa la app, solo para mejorarla, y nunca qué libros tienes ni cuáles escuchas. Además de eso, solo se conecta a internet para las compras de Storlit Plus, para las propinas y para descargar el modelo de voz que detecta capítulos, si usas esa función. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
       },
       {
         type: `p`,
@@ -68,12 +68,16 @@ export const storlitDocs = {
       { type: `h2`, text: `Lo que sale del teléfono` },
       {
         type: `p`,
-        text: `Storlit no envía datos de tu biblioteca ni de lo que escuchas. Solo sale algo en estos casos:`,
+        text: `Storlit nunca envía qué libros tienes, cuáles escuchas ni lo que escribes en tus marcadores. Solo sale algo en estos casos:`,
       },
       {
         type: `table`,
         headers: [`Cuándo`, `Qué pasa`],
         rows: [
+          [
+            `Mientras usas la app`,
+            `Si tu versión de la app lo incluye, usa **Google Analytics para Firebase**, un servicio de Google, para saber qué funciona y qué mejorar. Le cuenta qué pantallas se abren, cuánto tiempo se usa la app y algunas acciones: agregar libros (cuántos y si vienen de la carpeta, sueltos o de otra app), empezar a escuchar un libro o llegar al final, compartir (si fue una imagen, un texto o un audio, y de qué tipo), cómo termina una detección de capítulos, una compra o una propina, y cuándo se te pide calificar la app. También si tienes Storlit Plus, el idioma de la app y cuántos libros tienes, en grupos (por ejemplo, de 6 a 20). **Nunca se envían títulos, autores, archivos, audio ni notas**, así que no se sabe de qué libro se trata. Google recibe eso junto con un identificador de esta instalación que crea Firebase, el modelo, el sistema y el idioma del teléfono, la versión de la app y el país o la región, que deduce de la dirección IP. No se envía el identificador de publicidad. Los datos se usan solo para mejorar la app, nunca para publicidad, se guardan 14 meses y Google los trata según su propia política de privacidad.`,
+          ],
           [
             `Para Storlit Plus`,
             `Cuando abres la app, compras o restauras una compra, la app consulta a RevenueCat si tienes Storlit Plus. Ver «Compras de Storlit Plus y propinas», más abajo.`,
@@ -92,7 +96,7 @@ export const storlitDocs = {
           ],
           [
             `Si compartes algo`,
-            `Cuando compartes tus marcadores, un fragmento de audio o una imagen (la de tus estadísticas o la de un libro que terminaste), la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
+            `Cuando compartes tus marcadores, un fragmento de audio o una imagen (de tus estadísticas, de un libro o de un marcador con su nota), la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
           ],
           [
             `Si guardas una copia de tu biblioteca`,
@@ -110,7 +114,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `No vendemos datos, no hay publicidad y no hay seguimiento entre apps.`,
+        text: `No vendemos datos y no hay publicidad. No hay seguimiento entre apps: el identificador de Google Analytics es solo de Storlit.`,
       },
       { type: `h2`, text: `Compras de Storlit Plus y propinas` },
       {
@@ -150,7 +154,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Tus derechos` },
       {
         type: `p`,
-        text: `Tu biblioteca y tu avance están en tu teléfono y en las copias que tú guardes, así que los manejas tú: puedes borrar marcadores, eliminar libros de la biblioteca o borrar la app para eliminar todo. Las copias que guardaste las borras tú, donde las hayas puesto. Si nos escribiste y quieres que borremos ese correo, o quieres que se borre el registro de tus compras y propinas en RevenueCat, pídelo a la misma dirección. Borrar ese registro no anula los pagos: siguen en tu cuenta de Google Play, y Storlit Plus se puede restaurar.`,
+        text: `Tu biblioteca y tu avance están en tu teléfono y en las copias que tú guardes, así que los manejas tú: puedes borrar marcadores, eliminar libros de la biblioteca o borrar la app para eliminar todo. Las copias que guardaste las borras tú, donde las hayas puesto. Si nos escribiste y quieres que borremos ese correo, o quieres que se borre el registro de tus compras y propinas en RevenueCat o lo que Google Analytics midió en esta instalación, pídelo a la misma dirección. Borrar el registro de RevenueCat no anula los pagos: siguen en tu cuenta de Google Play, y Storlit Plus se puede restaurar.`,
       },
       {
         type: `p`,
@@ -166,7 +170,7 @@ export const storlitDocs = {
 
   privacy: {
     title: `Storlit Privacy Policy`,
-    updated: `Last updated: December 30, 2026.`,
+    updated: `Last updated: December 31, 2026.`,
     altLangPath: `/storlit/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/terms`,
@@ -174,7 +178,7 @@ export const storlitDocs = {
     blocks: [
       {
         type: `p`,
-        text: `Storlit is an audiobook player for your own files. It has no accounts, shows no ads, and doesn’t measure how you use the app. It only connects to the internet for Storlit Plus purchases, for tips, and to download the voice model that detects chapters, if you use that feature. This policy explains what is stored on your phone and what can leave it.`,
+        text: `Storlit is an audiobook player for your own files. It has no accounts and shows no ads. Versions that include Google Analytics measure how the app is used, only to improve it, and never which books you have or listen to. Apart from that, it only connects to the internet for Storlit Plus purchases, for tips, and to download the voice model that detects chapters, if you use that feature. This policy explains what is stored on your phone and what can leave it.`,
       },
       {
         type: `p`,
@@ -228,12 +232,16 @@ export const storlitDocs = {
       { type: `h2`, text: `What leaves your phone` },
       {
         type: `p`,
-        text: `Storlit doesn’t send data about your library or what you listen to. Something only leaves your phone in these cases:`,
+        text: `Storlit never sends which books you have, which ones you listen to, or what you write in your bookmarks. Something only leaves your phone in these cases:`,
       },
       {
         type: `table`,
         headers: [`When`, `What happens`],
         rows: [
+          [
+            `While you use the app`,
+            `If your version of the app includes it, it uses **Google Analytics for Firebase**, a Google service, to learn what works and what to improve. It reports which screens are opened, how long the app is used, and a few actions: adding books (how many, and whether they come from the folder, as single files or from another app), starting a book or reaching the end, sharing (whether it was an image, text or audio, and what kind), how chapter detection, a purchase or a tip ends, and when you’re asked to rate the app. Also whether you have Storlit Plus, the app’s language, and how many books you have, in ranges (for example, 6 to 20). **Titles, authors, files, audio and notes are never sent**, so there’s no way to tell which book it is. Google receives this along with an identifier for this installation created by Firebase, your phone’s model, system and language, the app version, and the country or region, which it infers from your IP address. The advertising identifier is not sent. The data is used only to improve the app, never for advertising, is kept for 14 months, and Google handles it under its own privacy policy.`,
+          ],
           [
             `For Storlit Plus`,
             `When you open the app, buy or restore a purchase, the app checks with RevenueCat whether you have Storlit Plus. See “Storlit Plus purchases and tips” below.`,
@@ -252,7 +260,7 @@ export const storlitDocs = {
           ],
           [
             `If you share something`,
-            `When you share your bookmarks, an audio clip or an image (of your stats or of a book you finished), the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
+            `When you share your bookmarks, an audio clip or an image (of your stats, a book, or a bookmark with its note), the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
           ],
           [
             `If you save a backup of your library`,
@@ -270,7 +278,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `We don’t sell data, there are no ads, and there’s no tracking across apps.`,
+        text: `We don’t sell data and there are no ads. There’s no tracking across apps: the Google Analytics identifier belongs to Storlit only.`,
       },
       { type: `h2`, text: `Storlit Plus purchases and tips` },
       {
@@ -310,7 +318,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Your rights` },
       {
         type: `p`,
-        text: `Your library and progress live on your phone and in any backups you save, so you’re in control: you can delete bookmarks, remove books from your library, or delete the app to erase everything. Backups you saved are yours to delete, wherever you put them. If you wrote to us and want that email deleted, or want the record of your purchases and tips at RevenueCat deleted, ask at the same address. Deleting that record doesn’t cancel the payments: they stay in your Google Play account, and Storlit Plus can be restored.`,
+        text: `Your library and progress live on your phone and in any backups you save, so you’re in control: you can delete bookmarks, remove books from your library, or delete the app to erase everything. Backups you saved are yours to delete, wherever you put them. If you wrote to us and want that email deleted, or want the record of your purchases and tips at RevenueCat or what Google Analytics measured for this installation deleted, ask at the same address. Deleting the RevenueCat record doesn’t cancel the payments: they stay in your Google Play account, and Storlit Plus can be restored.`,
       },
       {
         type: `p`,
