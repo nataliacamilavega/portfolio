@@ -44,13 +44,18 @@ export const storlitDocs = {
           `Tu biblioteca: el título, el autor, la tapa y los capítulos que la app lee de cada archivo, y dónde está cada archivo en el teléfono. También lo que cambias o agregas tú: títulos, tapas, capítulos y sagas.`,
           `Por dónde vas en cada libro, qué capítulos terminaste, la velocidad de cada libro y tus marcadores con sus notas.`,
           `Cuánto escuchas cada día de cada libro, para mostrarte tus estadísticas. Se guarda aunque no tengas Storlit Plus, y sigue contando si eliminas el libro de la biblioteca.`,
-          `Tus preferencias: idioma, apariencia, orden de la biblioteca, cuánto saltan los botones para adelantar y retroceder, la velocidad por defecto, los minutos del temporizador y si ya viste la guía de inicio.`,
+          `Tus preferencias: idioma, apariencia y colores, cómo se ordena y se ve la biblioteca, cuánto saltan los botones para adelantar y retroceder, la velocidad por defecto, el temporizador, las opciones de audio y si ya viste la guía de inicio.`,
+          `Si la app ya te pidió que la califiques, el día y la versión en que lo hizo, para no volver a pedirlo antes de tiempo.`,
           `Si compraste Storlit Plus o dejaste una propina, una copia de ese pago. La de Storlit Plus evita tener que preguntarle a la tienda cada vez que abres la app.`,
         ],
       },
       {
         type: `p`,
         text: `La primera vez que abres la app, se mira el idioma del teléfono para empezar en español o en inglés. Mientras escuchas, Android muestra una notificación con el título, la tapa y los controles, también en la pantalla de bloqueo. Todo eso pasa dentro del teléfono.`,
+      },
+      {
+        type: `p`,
+        text: `Si tu versión de la app incluye «Sacudir para seguir escuchando», el sensor de movimiento del teléfono se usa solo cuando el temporizador está por pausar el libro o acaba de pausarlo. Lo que mide no se guarda ni se envía, y puedes apagar esa opción cuando quieras.`,
       },
       {
         type: `p`,
@@ -83,15 +88,19 @@ export const storlitDocs = {
           ],
           [
             `Si detectas capítulos escuchando la voz`,
-            `La primera vez, la app descarga un modelo de voz de unos 40 MB desde alphacephei.com, el sitio de Vosk, la herramienta de reconocimiento de voz que usa. Como en cualquier descarga, ese sitio ve tu dirección IP; no recibe nada de tu biblioteca ni de tu audio. El audio se analiza en tu teléfono y no sale de él. Puedes borrar el modelo cuando quieras desde Ajustes → Modelos de voz.`,
+            `La primera vez en cada idioma, la app descarga un modelo de voz de unos 40 MB desde alphacephei.com, el sitio de Vosk, la herramienta de reconocimiento de voz que usa. Como en cualquier descarga, ese sitio ve tu dirección IP; no recibe nada de tu biblioteca ni de tu audio. El audio se analiza en tu teléfono y no sale de él. Puedes borrar los modelos cuando quieras desde Ajustes → Modelos de voz.`,
           ],
           [
             `Si compartes algo`,
-            `Cuando compartes tus marcadores, un fragmento de audio o la imagen de tus estadísticas, la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
+            `Cuando compartes tus marcadores, un fragmento de audio o una imagen (la de tus estadísticas o la de un libro que terminaste), la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
           ],
           [
             `Si guardas una copia de tu biblioteca`,
             `Desde Ajustes → Copia de seguridad, la app crea un archivo con los datos de tus libros (también los nombres de los archivos), tu avance, capítulos, marcadores con sus notas, sagas, tapas que elegiste y estadísticas. No incluye tus audios. **No es una copia en la nube de Storlit**: el archivo se guarda solo donde tú elijas y Natalia no lo recibe. Si eliges un servicio como Google Drive, vale la política de ese servicio. El archivo no está cifrado: quien lo tenga puede leerlo.`,
+          ],
+          [
+            `Si calificas la app`,
+            `El cartel para calificar y la ficha de la app son de Google Play. Google recibe tu calificación y la publica según sus propias políticas. La app no recibe lo que respondes.`,
           ],
           [
             `Al instalar y actualizar`,
@@ -195,13 +204,18 @@ export const storlitDocs = {
           `Your library: the title, author, cover and chapters the app reads from each file, and where each file is on your phone. Also what you change or add yourself: titles, covers, chapters and series.`,
           `Where you are in each book, which chapters you’ve finished, each book’s speed, and your bookmarks with their notes.`,
           `How long you listen to each book each day, to show you your stats. It’s kept even if you don’t have Storlit Plus, and it still counts if you remove the book from your library.`,
-          `Your preferences: language, appearance, library order, how far the skip buttons jump, your default speed, your sleep timer minutes, and whether you’ve seen the welcome guide.`,
+          `Your preferences: language, appearance and colors, how your library is sorted and shown, how far the skip buttons jump, your default speed, your sleep timer, your audio options, and whether you’ve seen the welcome guide.`,
+          `If the app has already asked you to rate it, the day and the version when it did, so it doesn’t ask again too soon.`,
           `If you bought Storlit Plus or left a tip, a copy of that payment. The Storlit Plus one means the app doesn’t have to ask the store every time you open it.`,
         ],
       },
       {
         type: `p`,
         text: `The first time you open the app, it checks your phone’s language to start in English or Spanish. While you listen, Android shows a notification with the title, cover and controls, on the lock screen too. All of this happens on your phone.`,
+      },
+      {
+        type: `p`,
+        text: `If your version of the app includes “Shake to keep listening”, your phone’s motion sensor is used only when the sleep timer is about to pause the book or has just paused it. What it measures isn’t stored or sent, and you can turn that option off anytime.`,
       },
       {
         type: `p`,
@@ -234,15 +248,19 @@ export const storlitDocs = {
           ],
           [
             `If you detect chapters by voice`,
-            `The first time, the app downloads a voice model of about 40 MB from alphacephei.com, the site of Vosk, the speech-recognition tool it uses. As with any download, that site sees your IP address; it receives nothing about your library or your audio. The audio is analyzed on your phone and never leaves it. You can delete the model anytime from Settings → Voice models.`,
+            `The first time in each language, the app downloads a voice model of about 40 MB from alphacephei.com, the site of Vosk, the speech-recognition tool it uses. As with any download, that site sees your IP address; it receives nothing about your library or your audio. The audio is analyzed on your phone and never leaves it. You can delete the models anytime from Settings → Voice models.`,
           ],
           [
             `If you share something`,
-            `When you share your bookmarks, an audio clip or the image of your stats, the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
+            `When you share your bookmarks, an audio clip or an image (of your stats or of a book you finished), the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
           ],
           [
             `If you save a backup of your library`,
             `From Settings → Backup, the app creates a file with your books’ details (including file names), your progress, chapters, bookmarks with their notes, series, covers you chose and stats. It doesn’t include your audio. **It isn’t a Storlit cloud backup**: the file is saved only where you choose, and Natalia doesn’t receive it. If you choose a service like Google Drive, that service’s policy applies. The file isn’t encrypted: anyone who has it can read it.`,
+          ],
+          [
+            `If you rate the app`,
+            `The rating prompt and the app’s store page belong to Google Play. Google receives your rating and publishes it under its own policies. The app doesn’t receive your answer.`,
           ],
           [
             `When you install and update`,
@@ -343,19 +361,22 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `**Storlit Plus** es un pago único, sin suscripción, que se hace con Google Play. Hoy desbloquea:`,
+        text: `**Storlit Plus** es un pago único, sin suscripción, que se hace con Google Play. Según la versión de la app que tengas, desbloquea:`,
       },
       {
         type: `ul`,
         items: [
-          `Cualquier velocidad, de 0.5× a 3×.`,
-          `El temporizador con la duración que quieras.`,
-          `Que el volumen baje de a poco antes de pausar.`,
+          `Cualquier velocidad, de 0.5× a 3×, saltear silencios y el realce de voz.`,
+          `El temporizador con la duración que quieras, y que el volumen baje poco a poco antes de pausar.`,
+          `Detectar los capítulos de un libro que no los trae, y crear y editar los capítulos.`,
+          `Las tapas a tu gusto (el diseño, el color o tu propia imagen), el color de acento y la biblioteca en lista.`,
+          `El modo ambiente y los widgets en la pantalla de inicio.`,
+          `Las estadísticas de lo que escuchas y los fragmentos de 30 segundos de tus marcadores para compartir.`,
         ],
       },
       {
         type: `p`,
-        text: `Si más adelante se suman funciones a Storlit Plus, quien ya lo compró las recibe sin pagar de nuevo. Pero la compra no obliga a publicar funciones nuevas ni a hacerlo con un ritmo fijo. La tienda muestra el precio en tu moneda antes de comprar.`,
+        text: `La lista de tu versión está en la app, en Ajustes → Storlit Plus. Si más adelante se suman funciones, quien ya lo compró las recibe sin pagar de nuevo. Pero la compra no obliga a publicar funciones nuevas ni a hacerlo con un ritmo fijo. La tienda muestra el precio en tu moneda antes de comprar.`,
       },
       {
         type: `p`,
@@ -363,7 +384,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `Los reembolsos los decide **Google Play**, según sus reglas y la ley que corresponda. Storlit no gestiona reembolsos propios. Si una compra se reembolsa, Storlit Plus deja de estar activo.`,
+        text: `Los reembolsos se piden en **Google Play**, que decide según sus reglas y la ley que corresponda. Si ya pasó el plazo de Google Play o te indica que hables con quien hizo la app, escribe a ${CONTACT_EMAIL}: Natalia revisa tu pedido y te responde. Si una compra se reembolsa, Storlit Plus deja de estar activo.`,
       },
       {
         type: `p`,
@@ -454,19 +475,22 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `**Storlit Plus** is a one-time payment, with no subscription, made through Google Play. Today it unlocks:`,
+        text: `**Storlit Plus** is a one-time payment, with no subscription, made through Google Play. Depending on your version of the app, it unlocks:`,
       },
       {
         type: `ul`,
         items: [
-          `Any speed, from 0.5× to 3×.`,
-          `A sleep timer as long as you like.`,
-          `The volume fading out before it pauses.`,
+          `Any speed, from 0.5× to 3×, skipping silences and voice boost.`,
+          `A sleep timer as long as you like, and the volume fading out before it pauses.`,
+          `Detecting chapters in a book that has none, and adding and editing chapters.`,
+          `Covers your way (the design, the color or your own image), your accent color and the library as a list.`,
+          `Ambient mode and home screen widgets.`,
+          `Your listening stats, and 30-second clips from your bookmarks to share.`,
         ],
       },
       {
         type: `p`,
-        text: `If features are added to Storlit Plus later, anyone who already bought it gets them without paying again. But the purchase doesn’t require new features to be released, or released on a set schedule. The store shows the price in your currency before you buy.`,
+        text: `The list for your version is in the app, in Settings → Storlit Plus. If features are added later, anyone who already bought it gets them without paying again. But the purchase doesn’t require new features to be released, or released on a set schedule. The store shows the price in your currency before you buy.`,
       },
       {
         type: `p`,
@@ -474,7 +498,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `Refunds are decided by **Google Play**, under its rules and the applicable law. Storlit doesn’t handle refunds itself. If a purchase is refunded, Storlit Plus stops being active.`,
+        text: `You request refunds from **Google Play**, which decides under its rules and the applicable law. If Google Play’s window has passed, or it tells you to contact the developer, write to ${CONTACT_EMAIL}: Natalia will review your request and reply. If a purchase is refunded, Storlit Plus stops being active.`,
       },
       {
         type: `p`,
