@@ -6,7 +6,7 @@ import { CONTACT_EMAIL } from "../Susurrus/content";
 export const storlitDocs = {
   privacidad: {
     title: `Política de privacidad de Storlit`,
-    updated: `Última actualización: 31 de diciembre de 2026.`,
+    updated: `Última actualización: 1 de enero de 2027.`,
     altLangPath: `/storlit/privacy`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/terminos`,
@@ -14,7 +14,7 @@ export const storlitDocs = {
     blocks: [
       {
         type: `p`,
-        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas y no muestra publicidad. Las versiones que incluyen Google Analytics miden cómo se usa la app, solo para mejorarla, y nunca qué libros tienes ni cuáles escuchas. Además de eso, solo se conecta a internet para las compras de Storlit Plus, para las propinas y para descargar el modelo de voz que detecta capítulos, si usas esa función. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
+        text: `Storlit es un reproductor de audiolibros para tus propios archivos. No tiene cuentas y no muestra publicidad. Las versiones que incluyen Google Analytics miden cómo se usa la app, solo para mejorarla, y nunca qué libros tienes ni cuáles escuchas. Además de eso, solo se conecta a internet para las compras de Storlit Plus, para las propinas, para descargar el modelo de voz que detecta capítulos y para buscar los datos de un libro, si usas esas funciones. Esta política explica qué se guarda en tu teléfono y qué puede salir de él.`,
       },
       {
         type: `p`,
@@ -31,7 +31,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `**La app no sube tus archivos a ningún lado.** Solo sale un fragmento de audio si tú decides compartirlo.`,
+        text: `**La app no sube tus archivos a ningún lado.** Un audiolibro o un fragmento solo sale del teléfono si tú decides enviarlo.`,
       },
       { type: `h2`, text: `Lo que se guarda en tu teléfono` },
       {
@@ -41,7 +41,7 @@ export const storlitDocs = {
       {
         type: `ul`,
         items: [
-          `Tu biblioteca: el título, el autor, la tapa y los capítulos que la app lee de cada archivo, y dónde está cada archivo en el teléfono. También lo que cambias o agregas tú: títulos, tapas, capítulos y sagas.`,
+          `Tu biblioteca: el título, el autor, la tapa y los capítulos que la app lee de cada archivo, y dónde está cada archivo en el teléfono. También lo que cambias o agregas tú: títulos, tapas, capítulos, sagas y colecciones.`,
           `Por dónde vas en cada libro, qué capítulos terminaste, la velocidad de cada libro y tus marcadores con sus notas.`,
           `Cuánto escuchas cada día de cada libro, para mostrarte tus estadísticas. Se guarda aunque no tengas Storlit Plus, y sigue contando si eliminas el libro de la biblioteca.`,
           `Tus preferencias: idioma, apariencia y colores, cómo se ordena y se ve la biblioteca, cuánto saltan los botones para adelantar y retroceder, la velocidad por defecto, el temporizador, las opciones de audio y si ya viste la guía de inicio.`,
@@ -68,7 +68,7 @@ export const storlitDocs = {
       { type: `h2`, text: `Lo que sale del teléfono` },
       {
         type: `p`,
-        text: `Storlit nunca envía qué libros tienes, cuáles escuchas ni lo que escribes en tus marcadores. Solo sale algo en estos casos:`,
+        text: `Storlit nunca envía por su cuenta qué libros tienes, cuáles escuchas ni lo que escribes en tus marcadores. Solo sale algo en estos casos:`,
       },
       {
         type: `table`,
@@ -76,7 +76,7 @@ export const storlitDocs = {
         rows: [
           [
             `Mientras usas la app`,
-            `Si tu versión de la app lo incluye, usa **Google Analytics para Firebase**, un servicio de Google, para saber qué funciona y qué mejorar. Le cuenta qué pantallas se abren, cuánto tiempo se usa la app y algunas acciones: agregar libros (cuántos y si vienen de la carpeta, sueltos o de otra app), empezar a escuchar un libro o llegar al final, compartir (si fue una imagen, un texto o un audio, y de qué tipo), cómo termina una detección de capítulos, una compra o una propina, y cuándo se te pide calificar la app. También si tienes Storlit Plus, el idioma de la app y cuántos libros tienes, en grupos (por ejemplo, de 6 a 20). **Nunca se envían títulos, autores, archivos, audio ni notas**, así que no se sabe de qué libro se trata. Google recibe eso junto con un identificador de esta instalación que crea Firebase, el modelo, el sistema y el idioma del teléfono, la versión de la app y el país o la región, que deduce de la dirección IP. No se envía el identificador de publicidad. Los datos se usan solo para mejorar la app, nunca para publicidad, se guardan 14 meses y Google los trata según su propia política de privacidad.`,
+            `Si tu versión de la app lo incluye, usa **Google Analytics para Firebase**, un servicio de Google, para saber qué funciona y qué mejorar. Le cuenta qué pantallas se abren, cuánto tiempo se usa la app y algunas acciones: agregar libros (cuántos y si vienen de la carpeta, sueltos o de otra app), empezar a escuchar un libro o llegar al final, compartir (si fue una imagen, un texto, un fragmento o un audiolibro, y de qué tipo), cómo termina una detección de capítulos, una compra o una propina, y cuándo se te pide calificar la app. También si tienes Storlit Plus, el idioma de la app y cuántos libros tienes, en grupos (por ejemplo, de 6 a 20). **Nunca se envían títulos, autores, archivos, audio ni notas**, así que no se sabe de qué libro se trata. Google recibe eso junto con un identificador de esta instalación que crea Firebase, el modelo, el sistema y el idioma del teléfono, la versión de la app y el país o la región, que deduce de la dirección IP. No se envía el identificador de publicidad. Los datos se usan solo para mejorar la app, nunca para publicidad, se guardan 14 meses y Google los trata según su propia política de privacidad.`,
           ],
           [
             `Para Storlit Plus`,
@@ -95,12 +95,16 @@ export const storlitDocs = {
             `La primera vez en cada idioma, la app descarga un modelo de voz de unos 40 MB desde alphacephei.com, el sitio de Vosk, la herramienta de reconocimiento de voz que usa. Como en cualquier descarga, ese sitio ve tu dirección IP; no recibe nada de tu biblioteca ni de tu audio. El audio se analiza en tu teléfono y no sale de él. Puedes borrar los modelos cuando quieras desde Ajustes → Modelos de voz.`,
           ],
           [
+            `Si buscas los datos de un libro en internet`,
+            `Si tu versión de la app lo incluye, puedes completar el título, el autor y la tapa de un libro con **Open Library** (openlibrary.org), un catálogo público de Internet Archive. Cuando tocas «Buscar», la app le envía el texto del buscador, que empieza con el título y el autor del libro y puedes cambiar antes, y el idioma de la app. Las tapas de los resultados se descargan de ahí. Ese sitio ve tu dirección IP y la trata según su propia política (archive.org/about/terms). No recibe tu audio ni el resto de tu biblioteca, y **nada se envía si no tocas «Buscar»**.`,
+          ],
+          [
             `Si compartes algo`,
-            `Cuando compartes tus marcadores, un fragmento de audio o una imagen (de tus estadísticas, de un libro o de un marcador con su nota), la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
+            `Cuando compartes tus marcadores, un audiolibro, un fragmento de audio o una imagen (de tus estadísticas, de un libro o de un marcador con su nota), la app se lo pasa a la app que elijas (por ejemplo, un chat o el correo). Desde ahí, vale la política de esa app.`,
           ],
           [
             `Si guardas una copia de tu biblioteca`,
-            `Desde Ajustes → Copia de seguridad, la app crea un archivo con los datos de tus libros (también los nombres de los archivos), tu avance, capítulos, marcadores con sus notas, sagas, tapas que elegiste y estadísticas. No incluye tus audios. **No es una copia en la nube de Storlit**: el archivo se guarda solo donde tú elijas y Natalia no lo recibe. Si eliges un servicio como Google Drive, vale la política de ese servicio. El archivo no está cifrado: quien lo tenga puede leerlo.`,
+            `Desde Ajustes → Copia de seguridad, la app crea un archivo con los datos de tus libros (también los nombres de los archivos), tu avance, capítulos, marcadores con sus notas, sagas, colecciones, tapas que elegiste y estadísticas. No incluye tus audios. **No es una copia en la nube de Storlit**: el archivo se guarda solo donde tú elijas y Natalia no lo recibe. Si eliges un servicio como Google Drive, vale la política de ese servicio. El archivo no está cifrado: quien lo tenga puede leerlo.`,
           ],
           [
             `Si calificas la app`,
@@ -170,7 +174,7 @@ export const storlitDocs = {
 
   privacy: {
     title: `Storlit Privacy Policy`,
-    updated: `Last updated: December 31, 2026.`,
+    updated: `Last updated: January 1, 2027.`,
     altLangPath: `/storlit/privacidad`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/terms`,
@@ -178,7 +182,7 @@ export const storlitDocs = {
     blocks: [
       {
         type: `p`,
-        text: `Storlit is an audiobook player for your own files. It has no accounts and shows no ads. Versions that include Google Analytics measure how the app is used, only to improve it, and never which books you have or listen to. Apart from that, it only connects to the internet for Storlit Plus purchases, for tips, and to download the voice model that detects chapters, if you use that feature. This policy explains what is stored on your phone and what can leave it.`,
+        text: `Storlit is an audiobook player for your own files. It has no accounts and shows no ads. Versions that include Google Analytics measure how the app is used, only to improve it, and never which books you have or listen to. Apart from that, it only connects to the internet for Storlit Plus purchases, for tips, to download the voice model that detects chapters, and to look up a book’s details, if you use those features. This policy explains what is stored on your phone and what can leave it.`,
       },
       {
         type: `p`,
@@ -195,7 +199,7 @@ export const storlitDocs = {
       },
       {
         type: `p`,
-        text: `**The app never uploads your files.** An audio clip only leaves your phone if you choose to share it.`,
+        text: `**The app never uploads your files.** An audiobook or a clip only leaves your phone if you choose to send it.`,
       },
       { type: `h2`, text: `What is stored on your phone` },
       {
@@ -205,7 +209,7 @@ export const storlitDocs = {
       {
         type: `ul`,
         items: [
-          `Your library: the title, author, cover and chapters the app reads from each file, and where each file is on your phone. Also what you change or add yourself: titles, covers, chapters and series.`,
+          `Your library: the title, author, cover and chapters the app reads from each file, and where each file is on your phone. Also what you change or add yourself: titles, covers, chapters, series and collections.`,
           `Where you are in each book, which chapters you’ve finished, each book’s speed, and your bookmarks with their notes.`,
           `How long you listen to each book each day, to show you your stats. It’s kept even if you don’t have Storlit Plus, and it still counts if you remove the book from your library.`,
           `Your preferences: language, appearance and colors, how your library is sorted and shown, how far the skip buttons jump, your default speed, your sleep timer, your audio options, and whether you’ve seen the welcome guide.`,
@@ -232,7 +236,7 @@ export const storlitDocs = {
       { type: `h2`, text: `What leaves your phone` },
       {
         type: `p`,
-        text: `Storlit never sends which books you have, which ones you listen to, or what you write in your bookmarks. Something only leaves your phone in these cases:`,
+        text: `Storlit never sends on its own which books you have, which ones you listen to, or what you write in your bookmarks. Something only leaves your phone in these cases:`,
       },
       {
         type: `table`,
@@ -240,7 +244,7 @@ export const storlitDocs = {
         rows: [
           [
             `While you use the app`,
-            `If your version of the app includes it, it uses **Google Analytics for Firebase**, a Google service, to learn what works and what to improve. It reports which screens are opened, how long the app is used, and a few actions: adding books (how many, and whether they come from the folder, as single files or from another app), starting a book or reaching the end, sharing (whether it was an image, text or audio, and what kind), how chapter detection, a purchase or a tip ends, and when you’re asked to rate the app. Also whether you have Storlit Plus, the app’s language, and how many books you have, in ranges (for example, 6 to 20). **Titles, authors, files, audio and notes are never sent**, so there’s no way to tell which book it is. Google receives this along with an identifier for this installation created by Firebase, your phone’s model, system and language, the app version, and the country or region, which it infers from your IP address. The advertising identifier is not sent. The data is used only to improve the app, never for advertising, is kept for 14 months, and Google handles it under its own privacy policy.`,
+            `If your version of the app includes it, it uses **Google Analytics for Firebase**, a Google service, to learn what works and what to improve. It reports which screens are opened, how long the app is used, and a few actions: adding books (how many, and whether they come from the folder, as single files or from another app), starting a book or reaching the end, sharing (whether it was an image, text, a clip or an audiobook, and what kind), how chapter detection, a purchase or a tip ends, and when you’re asked to rate the app. Also whether you have Storlit Plus, the app’s language, and how many books you have, in ranges (for example, 6 to 20). **Titles, authors, files, audio and notes are never sent**, so there’s no way to tell which book it is. Google receives this along with an identifier for this installation created by Firebase, your phone’s model, system and language, the app version, and the country or region, which it infers from your IP address. The advertising identifier is not sent. The data is used only to improve the app, never for advertising, is kept for 14 months, and Google handles it under its own privacy policy.`,
           ],
           [
             `For Storlit Plus`,
@@ -259,12 +263,16 @@ export const storlitDocs = {
             `The first time in each language, the app downloads a voice model of about 40 MB from alphacephei.com, the site of Vosk, the speech-recognition tool it uses. As with any download, that site sees your IP address; it receives nothing about your library or your audio. The audio is analyzed on your phone and never leaves it. You can delete the models anytime from Settings → Voice models.`,
           ],
           [
+            `If you look up a book’s details online`,
+            `If your version of the app includes it, you can fill in a book’s title, author and cover with **Open Library** (openlibrary.org), a public catalog from the Internet Archive. When you tap “Search”, the app sends it the text in the search field, which starts with the book’s title and author and you can change first, and the app’s language. The covers in the results are downloaded from there. That site sees your IP address and handles it under its own policy (archive.org/about/terms). It doesn’t receive your audio or the rest of your library, and **nothing is sent unless you tap “Search”**.`,
+          ],
+          [
             `If you share something`,
-            `When you share your bookmarks, an audio clip or an image (of your stats, a book, or a bookmark with its note), the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
+            `When you share your bookmarks, an audiobook, an audio clip or an image (of your stats, a book, or a bookmark with its note), the app hands it to the app you choose (for example, a chat or your email). From there, that app’s policy applies.`,
           ],
           [
             `If you save a backup of your library`,
-            `From Settings → Backup, the app creates a file with your books’ details (including file names), your progress, chapters, bookmarks with their notes, series, covers you chose and stats. It doesn’t include your audio. **It isn’t a Storlit cloud backup**: the file is saved only where you choose, and Natalia doesn’t receive it. If you choose a service like Google Drive, that service’s policy applies. The file isn’t encrypted: anyone who has it can read it.`,
+            `From Settings → Backup, the app creates a file with your books’ details (including file names), your progress, chapters, bookmarks with their notes, series, collections, covers you chose and stats. It doesn’t include your audio. **It isn’t a Storlit cloud backup**: the file is saved only where you choose, and Natalia doesn’t receive it. If you choose a service like Google Drive, that service’s policy applies. The file isn’t encrypted: anyone who has it can read it.`,
           ],
           [
             `If you rate the app`,
@@ -334,7 +342,7 @@ export const storlitDocs = {
 
   terminos: {
     title: `Términos de uso de Storlit`,
-    updated: `Última actualización: 30 de diciembre de 2026.`,
+    updated: `Última actualización: 1 de enero de 2027.`,
     altLangPath: `/storlit/terms`,
     altLangLabel: `English`,
     otherDocPath: `/storlit/privacidad`,
@@ -360,7 +368,7 @@ export const storlitDocs = {
       { type: `h2`, text: `2. Tus archivos` },
       {
         type: `p`,
-        text: `Eres responsable de tener derecho a escuchar los archivos que abres en la app. Storlit no quita protecciones anticopia ni sirve para conseguir audiolibros. Los archivos siguen siendo tuyos y quedan donde estaban: la app solo los copia, mueve o borra cuando tú se lo pides.`,
+        text: `Eres responsable de tener derecho a escuchar los archivos que abres en la app y a compartir los que envías. Storlit no quita protecciones anticopia ni sirve para conseguir audiolibros. Los archivos siguen siendo tuyos y quedan donde estaban: la app solo los copia, mueve o borra cuando tú se lo pides.`,
       },
       { type: `h2`, text: `3. Lo gratis, Storlit Plus y las propinas` },
       {
@@ -418,7 +426,7 @@ export const storlitDocs = {
       { type: `h2`, text: `5. Disponibilidad y cambios en la app` },
       {
         type: `p`,
-        text: `La app funciona sin conexión, salvo para comprar o restaurar Storlit Plus, para dejar una propina y para descargar, la primera vez, el modelo de voz que detecta capítulos. Depende de tu teléfono, de su sistema y de los formatos que pueda leer; no se garantiza que funcione con todos los archivos ni en todos los teléfonos.`,
+        text: `La app funciona sin conexión, salvo para comprar o restaurar Storlit Plus, para dejar una propina, para buscar los datos de un libro y para descargar, la primera vez, el modelo de voz que detecta capítulos. Depende de tu teléfono, de su sistema y de los formatos que pueda leer; no se garantiza que funcione con todos los archivos ni en todos los teléfonos.`,
       },
       {
         type: `p`,
@@ -448,7 +456,7 @@ export const storlitDocs = {
 
   terms: {
     title: `Storlit Terms of Use`,
-    updated: `Last updated: December 30, 2026.`,
+    updated: `Last updated: January 1, 2027.`,
     altLangPath: `/storlit/terminos`,
     altLangLabel: `Español`,
     otherDocPath: `/storlit/privacy`,
@@ -474,7 +482,7 @@ export const storlitDocs = {
       { type: `h2`, text: `2. Your files` },
       {
         type: `p`,
-        text: `You’re responsible for having the right to listen to the files you open in the app. Storlit doesn’t remove copy protection and isn’t a way to get audiobooks. Your files stay yours and stay where they were: the app only copies, moves or deletes them when you ask it to.`,
+        text: `You’re responsible for having the right to listen to the files you open in the app and to share the ones you send. Storlit doesn’t remove copy protection and isn’t a way to get audiobooks. Your files stay yours and stay where they were: the app only copies, moves or deletes them when you ask it to.`,
       },
       { type: `h2`, text: `3. What’s free, Storlit Plus and tips` },
       {
@@ -532,7 +540,7 @@ export const storlitDocs = {
       { type: `h2`, text: `5. Availability and changes to the app` },
       {
         type: `p`,
-        text: `The app works offline, except to buy or restore Storlit Plus, to leave a tip and to download, the first time, the voice model that detects chapters. It depends on your phone, its system and the formats it can read; it isn’t guaranteed to work with every file or on every phone.`,
+        text: `The app works offline, except to buy or restore Storlit Plus, to leave a tip, to look up a book’s details and to download, the first time, the voice model that detects chapters. It depends on your phone, its system and the formats it can read; it isn’t guaranteed to work with every file or on every phone.`,
       },
       {
         type: `p`,
